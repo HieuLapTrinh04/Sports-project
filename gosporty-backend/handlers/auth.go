@@ -24,7 +24,6 @@ type User struct {
 	IsAdmin  bool               `json:"isAdmin" bson:"isAdmin"` // ✅ Add this
 }
 
-// JWT Claims - PHẢI KHỚP VỚI MIDDLEWARE
 type Claims struct {
 	UserID string `json:"userId"`
 	Email  string `json:"email"`
@@ -61,7 +60,6 @@ func LoginHandler(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Validate input
 	if loginData.Email == "" || loginData.Password == "" {
 		w.WriteHeader(http.StatusBadRequest)
 		json.NewEncoder(w).Encode(map[string]string{"error": "Email and password required"})
@@ -71,7 +69,6 @@ func LoginHandler(w http.ResponseWriter, r *http.Request) {
 	ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
 	defer cancel()
 
-	// Find user by email
 	coll := database.DB.Collection("users")
 	var user User
 	err := coll.FindOne(ctx, bson.M{"email": loginData.Email}).Decode(&user)
@@ -83,7 +80,6 @@ func LoginHandler(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Verify password
 	err = bcrypt.CompareHashAndPassword([]byte(user.Password), []byte(loginData.Password))
 	if err != nil {
 		log.Println("❌ Invalid password for:", loginData.Email)
@@ -92,16 +88,15 @@ func LoginHandler(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// ✅ CRITICAL: Tạo JWT token với userId là STRING
-	userIDStr := user.ID.Hex() // Chuyển ObjectID sang string
+	userIDStr := user.ID.Hex() 
 
 	claims := &Claims{
-		UserID: userIDStr, // ✅ Phải là string
+		UserID: userIDStr,
 		Email:  user.Email,
 		RegisteredClaims: jwt.RegisteredClaims{
 			ExpiresAt: jwt.NewNumericDate(time.Now().Add(24 * 7 * time.Hour)), // 7 days
 			IssuedAt:  jwt.NewNumericDate(time.Now()),
-			Subject:   userIDStr, // ✅ Subject cũng là userId
+			Subject:   userIDStr,
 		},
 	}
 
@@ -115,12 +110,10 @@ func LoginHandler(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Don't send password back
 	user.Password = ""
 
 	log.Printf("✅ User logged in: %s (ID: %s)\n", user.Email, userIDStr)
 
-	// Return token and user info
 	w.WriteHeader(http.StatusOK)
 	json.NewEncoder(w).Encode(map[string]interface{}{
 		"token": tokenString,
@@ -128,12 +121,11 @@ func LoginHandler(w http.ResponseWriter, r *http.Request) {
 			"_id":     user.ID,
 			"email":   user.Email,
 			"name":    user.Name,
-			"isAdmin": user.IsAdmin, // ✅ Add this
+			"isAdmin": user.IsAdmin, 
 		},
 	})
 }
 
-// RegisterHandler - Register new user
 func RegisterHandler(w http.ResponseWriter, r *http.Request) {
 	w.Header().Set("Content-Type", "application/json")
 
@@ -149,7 +141,6 @@ func RegisterHandler(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Validate
 	if newUser.Email == "" || newUser.Password == "" {
 		w.WriteHeader(http.StatusBadRequest)
 		json.NewEncoder(w).Encode(map[string]string{"error": "Email and password required"})
@@ -159,7 +150,6 @@ func RegisterHandler(w http.ResponseWriter, r *http.Request) {
 	ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
 	defer cancel()
 
-	// Check if user exists
 	coll := database.DB.Collection("users")
 	var existing User
 	err := coll.FindOne(ctx, bson.M{"email": newUser.Email}).Decode(&existing)
@@ -169,7 +159,6 @@ func RegisterHandler(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Hash password
 	hashedPassword, err := bcrypt.GenerateFromPassword([]byte(newUser.Password), bcrypt.DefaultCost)
 	if err != nil {
 		w.WriteHeader(http.StatusInternalServerError)
@@ -180,7 +169,6 @@ func RegisterHandler(w http.ResponseWriter, r *http.Request) {
 	newUser.Password = string(hashedPassword)
 	newUser.ID = primitive.NewObjectID()
 
-	// Insert user
 	_, err = coll.InsertOne(ctx, newUser)
 	if err != nil {
 		log.Println("❌ Failed to create user:", err)
@@ -189,7 +177,6 @@ func RegisterHandler(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Generate token for new user
 	userIDStr := newUser.ID.Hex()
 
 	claims := &Claims{
@@ -212,7 +199,6 @@ func RegisterHandler(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Don't send password back
 	newUser.Password = ""
 
 	log.Printf("✅ New user registered: %s (ID: %s)\n", newUser.Email, userIDStr)

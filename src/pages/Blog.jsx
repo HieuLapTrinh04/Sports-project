@@ -7,7 +7,6 @@ const Blog = () => {
   const [selectedCategory, setSelectedCategory] = useState("all");
   const [searchTerm, setSearchTerm] = useState("");
 
-  // Sample blog posts data
   const blogPosts = [
     {
       id: 1,
@@ -89,7 +88,6 @@ const Blog = () => {
 
   const categories = ["all", "Fitness", "Gear", "Nutrition", "Yoga"];
 
-  // Filter posts
   const filteredPosts = blogPosts.filter((post) => {
     const matchCategory =
       selectedCategory === "all" || post.category === selectedCategory;
@@ -103,7 +101,6 @@ const Blog = () => {
     <div>
       <Navbar />
       <div className="min-h-screen bg-gray-50 mt-16">
-        {/* Hero Section */}
         <div className="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-20">
           <div className="container mx-auto px-4">
             <h1 className="text-4xl md:text-5xl font-bold mb-4 text-center">
@@ -116,7 +113,6 @@ const Blog = () => {
           </div>
         </div>
 
-        {/* Search & Filter Section */}
         <div className="container mx-auto px-4 py-8">
           <div className="bg-white rounded-lg shadow-md p-6 mb-8">
             <div className="flex flex-col md:flex-row gap-4 items-center justify-between">
@@ -131,7 +127,6 @@ const Blog = () => {
                 />
               </div>
 
-              {/* Category Filter */}
               <div className="flex gap-2 flex-wrap">
                 {categories.map((cat) => (
                   <button
@@ -150,14 +145,12 @@ const Blog = () => {
             </div>
           </div>
 
-          {/* Blog Posts Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {filteredPosts.map((post) => (
               <article
                 key={post.id}
                 className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition duration-300"
               >
-                {/* Image */}
                 <Link to={`/blog/${post.slug}`}>
                   <div className="relative overflow-hidden h-48">
                     <img
@@ -173,7 +166,6 @@ const Blog = () => {
                   </div>
                 </Link>
 
-                {/* Content */}
                 <div className="p-6">
                   <Link to={`/blog/${post.slug}`}>
                     <h2 className="text-xl font-bold mb-2 hover:text-blue-600 transition line-clamp-2">
@@ -185,7 +177,6 @@ const Blog = () => {
                     {post.excerpt}
                   </p>
 
-                  {/* Meta Info */}
                   <div className="flex items-center justify-between text-sm text-gray-500 mb-4">
                     <span>{post.author}</span>
                     <span>{post.readTime}</span>
@@ -218,7 +209,6 @@ const Blog = () => {
             ))}
           </div>
 
-          {/* No Results */}
           {filteredPosts.length === 0 && (
             <div className="text-center py-12">
               <svg
@@ -243,7 +233,6 @@ const Blog = () => {
             </div>
           )}
 
-          {/* Newsletter Section */}
           <div className="mt-16 bg-gradient-to-r from-blue-600 to-blue-800 rounded-lg p-8 text-white text-center">
             <h3 className="text-2xl font-bold mb-4">Đăng Ký Nhận Bản Tin</h3>
             <p className="mb-6 max-w-2xl mx-auto">

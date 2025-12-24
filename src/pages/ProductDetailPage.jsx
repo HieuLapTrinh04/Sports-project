@@ -45,7 +45,6 @@ const ProductDetailPage = () => {
         setSelectedSize(response.data.sizes[0]);
       }
       
-      // Fetch related products
       fetchRelatedProducts(response.data._id);
       
       setLoading(false);
@@ -75,7 +74,6 @@ const ProductDetailPage = () => {
   };
 
   const handleAddToCart = (productToAdd = null) => {
-    // Nếu có productToAdd (từ related products), xử lý riêng
     if (productToAdd) {
       const payload = {
         productId: productToAdd._id,
@@ -93,7 +91,6 @@ const ProductDetailPage = () => {
       return;
     }
 
-    // Xử lý cho sản phẩm chính
     if (!product) return;
 
     const payload = {
@@ -148,7 +145,6 @@ const ProductDetailPage = () => {
   return (
     <div className="min-h-screen bg-gray-50 py-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Breadcrumb */}
         <nav className="flex items-center space-x-2 text-sm text-gray-500 mb-8">
           <Link to="/" className="hover:text-blue-600">Trang chủ</Link>
           <span>/</span>
@@ -157,12 +153,9 @@ const ProductDetailPage = () => {
           <span className="text-gray-900 line-clamp-1">{product.name}</span>
         </nav>
 
-        {/* Product Detail */}
         <div className="bg-white rounded-2xl shadow-lg overflow-hidden mb-12">
           <div className="grid md:grid-cols-2 gap-8 p-8">
-            {/* Left: Images */}
             <div className="space-y-4">
-              {/* Main Image */}
               <div className="aspect-square bg-gray-50 rounded-xl overflow-hidden border-2 border-gray-200 relative">
                 <img
                   src={images[selectedImage] || defaultImage}
@@ -177,7 +170,6 @@ const ProductDetailPage = () => {
                 )}
               </div>
 
-              {/* Thumbnail Images */}
               {images.length > 1 && (
                 <div className="grid grid-cols-5 gap-2">
                   {images.map((img, index) => (
@@ -200,9 +192,7 @@ const ProductDetailPage = () => {
               )}
             </div>
 
-            {/* Right: Product Info */}
             <div className="space-y-6">
-              {/* Brand & Stock Status */}
               <div className="flex items-center justify-between">
                 <p className="text-sm text-gray-500 uppercase tracking-wide font-semibold">
                   {product.brand || product.category || "GOSPORTY"}
@@ -218,7 +208,6 @@ const ProductDetailPage = () => {
                 )}
               </div>
 
-              {/* Title */}
               <div>
                 <h1 className="text-3xl font-bold text-gray-900 mb-3">
                   {product.name}
@@ -237,7 +226,6 @@ const ProductDetailPage = () => {
                 </div>
               </div>
 
-              {/* Price */}
               <div className="border-t border-b py-6">
                 <div className="flex items-baseline gap-4">
                   <span className="text-4xl font-bold text-red-600">
@@ -256,14 +244,12 @@ const ProductDetailPage = () => {
                 )}
               </div>
 
-              {/* Description */}
               <div>
                 <p className="text-gray-600 leading-relaxed">
                   {product.description}
                 </p>
               </div>
 
-              {/* Color Selection */}
               {product.colors && product.colors.length > 0 && (
                 <div>
                   <label className="block text-sm font-semibold text-gray-900 mb-3">
@@ -287,7 +273,6 @@ const ProductDetailPage = () => {
                 </div>
               )}
 
-              {/* Size Selection */}
               {product.sizes && product.sizes.length > 0 && (
                 <div>
                   <label className="block text-sm font-semibold text-gray-900 mb-3">
@@ -311,7 +296,6 @@ const ProductDetailPage = () => {
                 </div>
               )}
 
-              {/* Quantity */}
               <div>
                 <label className="block text-sm font-semibold text-gray-900 mb-3">Số lượng:</label>
                 <div className="flex items-center gap-4">
@@ -352,7 +336,6 @@ const ProductDetailPage = () => {
                 </div>
               </div>
 
-              {/* Action Buttons */}
               <div className="flex gap-4 pt-4">
                 <button
                   onClick={() => handleAddToCart()}
@@ -371,7 +354,6 @@ const ProductDetailPage = () => {
                 </button>
               </div>
 
-              {/* Policies */}
               <div className="grid grid-cols-3 gap-4 pt-6 border-t">
                 <div className="text-center">
                   <svg className="w-10 h-10 text-green-500 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -398,8 +380,6 @@ const ProductDetailPage = () => {
             </div>
           </div>
         </div>
-
-        {/* Tabs Section - Features & Reviews */}
         <div className="bg-white rounded-2xl shadow-lg overflow-hidden mb-12">
           <div className="border-b border-gray-200">
             <nav className="flex">
@@ -491,7 +471,6 @@ const ProductDetailPage = () => {
           </div>
         </div>
 
-        {/* Related Products */}
         {relatedProducts.length > 0 && (
           <div>
             <h2 className="text-2xl font-bold text-gray-900 mb-6">Sản phẩm liên quan</h2>

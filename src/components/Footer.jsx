@@ -6,7 +6,6 @@ const Footer = () => {
     <footer className="bg-blue-800 text-gray-300 pb-6 pt-16 mt-16">
       <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
         
-        {/* Logo + About */}
         <div>
           <h2 className="text-2xl font-bold text-white mb-4">GoSporty</h2>
           <p className="text-sm">
@@ -14,7 +13,6 @@ const Footer = () => {
           </p>
         </div>
 
-        {/* Quick Links */}
         <div>
           <h3 className="text-lg font-semibold text-white mb-4">Quick Links</h3>
           <ul className="space-y-2 text-sm">
@@ -33,7 +31,6 @@ const Footer = () => {
           </ul>
         </div>
 
-        {/* Customer Service */}
         <div>
           <h3 className="text-lg font-semibold text-white mb-4">Customer Service</h3>
           <ul className="space-y-2 text-sm">
@@ -44,7 +41,6 @@ const Footer = () => {
           </ul>
         </div>
 
-        {/* Newsletter */}
         <div>
           <h3 className="text-lg font-semibold text-white mb-4">Newsletter</h3>
           <p className="text-sm mb-3">Get updates on new arrivals & offers.</p>

@@ -53,28 +53,24 @@ func GetDashboardStats(w http.ResponseWriter, r *http.Request) {
 
 	var stats DashboardStats
 
-	// Count total users
 	usersCount, err := database.DB.Collection("users").CountDocuments(ctx, bson.M{})
 	if err != nil {
 		log.Println("❌ Error counting users:", err)
 	}
 	stats.TotalUsers = usersCount
 
-	// Count total products
 	productsCount, err := database.DB.Collection("products").CountDocuments(ctx, bson.M{})
 	if err != nil {
 		log.Println("❌ Error counting products:", err)
 	}
 	stats.TotalProducts = productsCount
 
-	// Count total orders
 	ordersCount, err := database.DB.Collection("orders").CountDocuments(ctx, bson.M{})
 	if err != nil {
 		log.Println("❌ Error counting orders:", err)
 	}
 	stats.TotalOrders = ordersCount
 
-	// Calculate total revenue
 	pipeline := mongo.Pipeline{
 		{{Key: "$group", Value: bson.D{
 			{Key: "_id", Value: nil},
@@ -96,7 +92,6 @@ func GetDashboardStats(w http.ResponseWriter, r *http.Request) {
 		}
 	}
 
-	// Today's stats
 	today := time.Now()
 	startOfDay := time.Date(today.Year(), today.Month(), today.Day(), 0, 0, 0, 0, today.Location())
 
@@ -106,7 +101,6 @@ func GetDashboardStats(w http.ResponseWriter, r *http.Request) {
 
 	stats.TodayOrders, _ = database.DB.Collection("orders").CountDocuments(ctx, todayFilter)
 
-	// Today's revenue
 	todayPipeline := mongo.Pipeline{
 		{{Key: "$match", Value: todayFilter}},
 		{{Key: "$group", Value: bson.D{
@@ -125,7 +119,6 @@ func GetDashboardStats(w http.ResponseWriter, r *http.Request) {
 		}
 	}
 
-	// Pending and completed orders
 	stats.PendingOrders, _ = database.DB.Collection("orders").CountDocuments(ctx, bson.M{"status": "Đang xử lý"})
 	stats.CompletedOrders, _ = database.DB.Collection("orders").CountDocuments(ctx, bson.M{"status": "Hoàn thành"})
 
@@ -148,7 +141,6 @@ func GetUsersWithStats(w http.ResponseWriter, r *http.Request) {
 	ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
 	defer cancel()
 
-	// Get all users
 	cursor, err := database.DB.Collection("users").Find(ctx, bson.M{})
 	if err != nil {
 		log.Println("❌ Error fetching users:", err)
@@ -165,23 +157,19 @@ func GetUsersWithStats(w http.ResponseWriter, r *http.Request) {
 			continue
 		}
 
-		// Set role based on isAdmin
 		if user.IsAdmin {
 			user.Role = "admin"
 		} else {
 			user.Role = "user"
 		}
 
-		// Set default status if not exists
 		if user.Status == "" {
 			user.Status = "active"
 		}
 
-		// Count orders for this user
 		orderCount, _ := database.DB.Collection("orders").CountDocuments(ctx, bson.M{"userId": user.ID})
 		user.TotalOrders = int(orderCount)
 
-		// Calculate total spent
 		pipeline := mongo.Pipeline{
 			{{Key: "$match", Value: bson.M{"userId": user.ID}}},
 			{{Key: "$group", Value: bson.D{
@@ -214,8 +202,6 @@ func GetUsersWithStats(w http.ResponseWriter, r *http.Request) {
 	json.NewEncoder(w).Encode(users)
 }
 
-// GetRecentOrders - Lấy đơn hàng gần đây
-// GetRecentOrders - PHẢI format data đúng
 func GetRecentOrders(w http.ResponseWriter, r *http.Request) {
 	w.Header().Set("Content-Type", "application/json")
 
@@ -232,8 +218,8 @@ func GetRecentOrders(w http.ResponseWriter, r *http.Request) {
 	cursor, err := database.DB.Collection("orders").Find(ctx, bson.M{}, opts)
 	if err != nil {
 		log.Println("❌ Error fetching orders:", err)
-		w.WriteHeader(http.StatusOK)          // ✅ Trả về 200 với array rỗng
-		json.NewEncoder(w).Encode([]bson.M{}) // ✅ Empty array thay vì error
+		w.WriteHeader(http.StatusOK)          
+		json.NewEncoder(w).Encode([]bson.M{}) 
 		return
 	}
 	defer cursor.Close(ctx)
@@ -246,7 +232,6 @@ func GetRecentOrders(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// ✅ Nếu không có orders, trả về empty array
 	if orders == nil {
 		orders = []bson.M{}
 	}
@@ -269,7 +254,6 @@ func GetTopProducts(w http.ResponseWriter, r *http.Request) {
 	ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
 	defer cancel()
 
-	// Aggregate to get top selling products
 	pipeline := mongo.Pipeline{
 		{{Key: "$unwind", Value: "$items"}},
 		{{Key: "$group", Value: bson.D{

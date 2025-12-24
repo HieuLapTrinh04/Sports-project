@@ -15,19 +15,14 @@ import (
 )
 
 func main() {
-	// Connect to MongoDB
 	database.ConnectDB()
 
-	// Initialize cart collection
 	handlers.InitCartCollection(database.DB)
 
-	// Create router
 	r := mux.NewRouter()
 
-	// API subrouter
 	api := r.PathPrefix("/api").Subrouter()
 
-	// ============ PUBLIC ROUTES (NO AUTH) ============
 
 	// Auth
 	api.HandleFunc("/register", handlers.RegisterHandler).Methods("POST", "OPTIONS")
@@ -75,7 +70,6 @@ func main() {
 		w.Write([]byte(`{"message": "Welcome to your profile"}`))
 	})).Methods("GET", "OPTIONS")
 
-	// ============ CORS CONFIGURATION ============
 
 	c := cors.New(cors.Options{
 		AllowedOrigins: []string{
@@ -93,8 +87,6 @@ func main() {
 	})
 
 	handler := c.Handler(r)
-
-	// ============ START SERVER ============
 
 	port := os.Getenv("PORT")
 	if port == "" {

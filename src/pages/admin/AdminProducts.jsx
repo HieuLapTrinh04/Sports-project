@@ -87,7 +87,6 @@ const AdminProducts = () => {
     setShowDeleteModal(true);
   };
 
-  // ✅ FIX: Hàm cập nhật field riêng biệt với useCallback
   const updateProductField = React.useCallback((field, value) => {
     setSelectedProduct(prev => {
       if (!prev) return prev;
@@ -102,7 +101,6 @@ const AdminProducts = () => {
     try {
       const token = localStorage.getItem("token");
       
-      // Auto generate slug from name
       const slug = selectedProduct.name
         .toLowerCase()
         .normalize("NFD")
@@ -239,7 +237,6 @@ const AdminProducts = () => {
     return <div className="flex items-center gap-1">{stars}</div>;
   };
 
-  // ✅ FIX: ProductForm sử dụng callback riêng - Đảm bảo không tạo component mới
   const renderProductForm = () => (
     <div className="space-y-4">
       <div>
@@ -404,7 +401,6 @@ const AdminProducts = () => {
 
   return (
     <div className="p-8 bg-gray-50 min-h-screen">
-      {/* Header */}
       <div className="mb-8">
         <div className="flex items-center justify-between">
           <div>
@@ -431,7 +427,6 @@ const AdminProducts = () => {
         </div>
       </div>
 
-      {/* Filters */}
       <div className="bg-white rounded-lg shadow p-6 mb-6">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div>
@@ -462,7 +457,6 @@ const AdminProducts = () => {
         </div>
       </div>
 
-      {/* Products Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
         {filteredProducts.map((product) => (
           <div
@@ -549,7 +543,6 @@ const AdminProducts = () => {
         ))}
       </div>
 
-      {/* No Products */}
       {filteredProducts.length === 0 && (
         <div className="text-center py-12">
           <svg className="w-16 h-16 mx-auto mb-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -560,7 +553,6 @@ const AdminProducts = () => {
         </div>
       )}
 
-      {/* Add Product Modal */}
       {showAddModal && selectedProduct && (
         <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50 overflow-y-auto">
           <div className="bg-white rounded-lg max-w-2xl w-full max-h-[90vh] overflow-y-auto">
@@ -598,7 +590,6 @@ const AdminProducts = () => {
         </div>
       )}
 
-      {/* Edit Modal */}
       {showEditModal && selectedProduct && (
         <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50 overflow-y-auto">
           <div className="bg-white rounded-lg max-w-2xl w-full max-h-[90vh] overflow-y-auto">
@@ -636,7 +627,6 @@ const AdminProducts = () => {
         </div>
       )}
 
-      {/* Delete Confirmation Modal */}
       {showDeleteModal && selectedProduct && (
         <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50">
           <div className="bg-white rounded-lg max-w-md w-full p-6">

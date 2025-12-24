@@ -32,16 +32,13 @@ function Register() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
-      {/* Background Pattern */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-0 right-0 w-96 h-96 bg-orange-500 rounded-full filter blur-3xl"></div>
         <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-500 rounded-full filter blur-3xl"></div>
       </div>
 
-      {/* Register Card */}
       <div className="max-w-md w-full relative z-10">
         <div className="bg-white rounded-2xl shadow-2xl overflow-hidden">
-          {/* Header với gradient thể thao */}
           <div className="bg-gradient-to-r from-orange-500 to-blue-600 px-8 py-10 text-center">
             <div className="inline-flex items-center justify-center w-16 h-16 bg-white rounded-full mb-4 shadow-lg">
               <svg className="w-8 h-8 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -56,10 +53,8 @@ function Register() {
             </p>
           </div>
 
-          {/* Form */}
           <div className="px-8 py-8">
             <div onSubmit={handleSubmit} className="space-y-5">
-              {/* Success Message */}
               {msg && (
                 <div className="bg-green-50 border-l-4 border-green-500 p-4 rounded-md animate-pulse">
                   <div className="flex items-center">
@@ -71,7 +66,6 @@ function Register() {
                 </div>
               )}
 
-              {/* Error Message */}
               {error && (
                 <div className="bg-red-50 border-l-4 border-red-500 p-4 rounded-md">
                   <div className="flex items-center">
@@ -83,7 +77,6 @@ function Register() {
                 </div>
               )}
 
-              {/* Name Input */}
               <div>
                 <label htmlFor="name" className="block text-sm font-semibold text-gray-700 mb-2">
                   Họ và tên
@@ -106,7 +99,6 @@ function Register() {
                 </div>
               </div>
 
-              {/* Email Input */}
               <div>
                 <label htmlFor="email" className="block text-sm font-semibold text-gray-700 mb-2">
                   Email
@@ -129,7 +121,6 @@ function Register() {
                 </div>
               </div>
 
-              {/* Password Input */}
               <div>
                 <label htmlFor="password" className="block text-sm font-semibold text-gray-700 mb-2">
                   Mật khẩu
@@ -155,7 +146,6 @@ function Register() {
                 </p>
               </div>
 
-              {/* Submit Button */}
               <button
                 type="submit"
                 onClick={handleSubmit}
@@ -196,7 +186,6 @@ function Register() {
                 )}
               </button>
 
-              {/* Terms */}
               <p className="text-xs text-center text-gray-500">
                 Bằng việc đăng ký, bạn đồng ý với{" "}
                 <a href="#" className="text-orange-500 hover:text-orange-600 font-medium">
@@ -208,7 +197,6 @@ function Register() {
                 </a>
               </p>
 
-              {/* Divider */}
               <div className="relative my-6">
                 <div className="absolute inset-0 flex items-center">
                   <div className="w-full border-t border-gray-300"></div>
@@ -218,7 +206,6 @@ function Register() {
                 </div>
               </div>
 
-              {/* Login Link */}
               <div className="text-center">
                 <p className="text-sm text-gray-600">
                   Đã có tài khoản?{" "}
@@ -234,7 +221,6 @@ function Register() {
           </div>
         </div>
 
-        {/* Footer Benefits */}
         <div className="mt-8 grid grid-cols-3 gap-4 text-center">
           <div className="bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-3">
             <svg className="w-6 h-6 text-orange-400 mx-auto mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">

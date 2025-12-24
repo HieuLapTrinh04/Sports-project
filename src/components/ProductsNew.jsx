@@ -11,7 +11,7 @@ const ProductsNew = () => {
       .get("/products")
       .then((res) => {
         const productArray =
-          res.data.products || res.data.data || res.data; // Ưu tiên đúng field
+          res.data.products || res.data.data || res.data; 
 
         if (Array.isArray(productArray)) {
           const sortedProducts = [...productArray].sort(
@@ -23,7 +23,7 @@ const ProductsNew = () => {
         }
       })
       .catch((err) => console.error(err))
-      .finally(() => setLoading(false)); // ✅ tắt loading
+      .finally(() => setLoading(false)); 
   }, []);
 
   const displayProducts = products.slice(0, 12);

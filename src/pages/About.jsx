@@ -94,9 +94,7 @@ const About = () => {
           </div>
         </section>
 
-        {/* Section 4 - FAQ */}
         <section className="max-w-7xl mx-auto px-6 md:px-12 my-16 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
-          {/* Cột FAQ */}
           <div>
             <h3 className="text-4xl font-bold mb-6">
               CÂU HỎI THƯỜNG GẶP (FAQS)
@@ -120,7 +118,6 @@ const About = () => {
               </p>
             </details>
 
-            {/* Accordion 2 */}
             <details className="mb-4 border rounded-lg p-4 group">
               <summary
                 className="font-semibold text-lg cursor-pointer hover:text-blue-800 transition-colors 
@@ -134,7 +131,6 @@ const About = () => {
               </p>
             </details>
 
-            {/* Accordion 3 */}
             <details className="mb-4 border rounded-lg p-4 group">
               <summary
                 className="font-semibold text-lg cursor-pointer hover:text-blue-800 transition-colors 
@@ -148,7 +144,6 @@ const About = () => {
             </details>
           </div>
 
-          {/* Cột ảnh */}
           <div className="flex justify-center">
             <img
               src="https://go-sporty.monamedia.net/wp-content/uploads/2025/04/1989-1024x1024.jpg"

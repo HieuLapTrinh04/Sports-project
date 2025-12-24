@@ -23,13 +23,11 @@ const CartPage = () => {
     return cart.items.reduce((total, item) => total + (item.qty || 0), 0);
   };
 
-  // ✅ FIX: Xóa item
   const handleRemoveItem = (item) => {
     removeItem(item.productId, item.selectedColor, item.selectedSize);
     toast.success("Đã xóa sản phẩm khỏi giỏ hàng!");
   };
 
-  // ✅ FIX: Update số lượng
   const handleUpdateQuantity = (item, newQty) => {
     if (newQty < 1) {
       handleRemoveItem(item);
@@ -40,7 +38,6 @@ const CartPage = () => {
     toast.success("Đã cập nhật số lượng!");
   };
 
-  // Clear cart
   const handleClearCart = () => {
     if (window.confirm("Bạn có chắc muốn xóa toàn bộ giỏ hàng?")) {
       clearCartLocal();
@@ -92,7 +89,6 @@ const CartPage = () => {
       <Navbar />
 
       <div className="flex-grow max-w-7xl mx-auto px-4 pt-20 sm:px-6 lg:px-8 py-8">
-        {/* Header */}
         <div className="flex items-center justify-between mb-8">
           <div>
             <h1 className="text-3xl font-bold text-gray-900">Giỏ hàng của bạn</h1>
@@ -109,7 +105,6 @@ const CartPage = () => {
         </div>
 
         <div className="grid lg:grid-cols-3 gap-8">
-          {/* Cart Items */}
           <div className="lg:col-span-2 space-y-4">
             {cart.items.map((item, index) => (
               <div
@@ -117,7 +112,6 @@ const CartPage = () => {
                 className="bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition-shadow"
               >
                 <div className="flex gap-6">
-                  {/* Product Image */}
                   <Link
                     to={`/product/${item.productId}`}
                     className="flex-shrink-0"
@@ -132,7 +126,6 @@ const CartPage = () => {
                     />
                   </Link>
 
-                  {/* Product Info */}
                   <div className="flex-grow">
                     <Link to={`/product/${item.productId}`}>
                       <h3 className="text-lg font-semibold text-gray-900 hover:text-blue-600 mb-2">
@@ -158,7 +151,6 @@ const CartPage = () => {
                       </p>
                     </div>
 
-                    {/* Quantity Controls */}
                     <div className="flex items-center gap-4 mt-4">
                       <div className="flex items-center border-2 border-gray-300 rounded-lg">
                         <button
@@ -210,7 +202,6 @@ const CartPage = () => {
                       </button>
                     </div>
 
-                    {/* Subtotal */}
                     <div className="mt-4 pt-4 border-t border-gray-200">
                       <p className="text-sm text-gray-600">
                         Tạm tính:{" "}
@@ -225,7 +216,6 @@ const CartPage = () => {
             ))}
           </div>
 
-          {/* Order Summary */}
           <div className="lg:col-span-1">
             <div className="bg-white rounded-xl shadow-sm p-6 sticky top-24">
               <h2 className="text-xl font-bold text-gray-900 mb-6">
@@ -271,7 +261,6 @@ const CartPage = () => {
                 Tiếp tục mua sắm
               </Link>
 
-              {/* Trust Badges */}
               <div className="mt-6 pt-6 border-t border-gray-200 space-y-3">
                 <div className="flex items-center gap-3 text-sm text-gray-600">
                   <svg

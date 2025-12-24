@@ -44,7 +44,6 @@ function App() {
             path="/order-success/:orderId"
             element={<OrderSuccessPage />}
           />
-          {/* Admin Routes - Wrapped in AdminLayout */}
           <Route
             path="/admin"
             element={
@@ -59,11 +58,8 @@ function App() {
             <Route path="products" element={<AdminProducts />} />
           </Route>
 
-          {/* 404 */}
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
-
-        {/* Toast placement */}
         <ToastContainer
           position="top-right"
           autoClose={1800}

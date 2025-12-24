@@ -35,12 +35,10 @@ const AdminUsers = () => {
   const filterUsers = () => {
     let filtered = [...users];
 
-    // Filter by role
     if (roleFilter !== "all") {
       filtered = filtered.filter(user => user.role === roleFilter);
     }
 
-    // Filter by search term
     if (searchTerm) {
       filtered = filtered.filter(user =>
         user.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
@@ -97,7 +95,6 @@ const AdminUsers = () => {
 
   return (
     <div className="min-h-screen bg-gray-100">
-      {/* Header */}
       <div className="bg-white shadow">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
@@ -110,7 +107,6 @@ const AdminUsers = () => {
       </div>
 
       <div className="container mx-auto px-4 py-8">
-        {/* Stats */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-6">
           <div className="bg-white rounded-lg shadow p-6">
             <p className="text-gray-500 text-sm">Tổng người dùng</p>
@@ -136,10 +132,8 @@ const AdminUsers = () => {
           </div>
         </div>
 
-        {/* Filters */}
         <div className="bg-white rounded-lg shadow p-6 mb-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {/* Search */}
             <div>
               <input
                 type="text"
@@ -150,7 +144,6 @@ const AdminUsers = () => {
               />
             </div>
 
-            {/* Role Filter */}
             <div className="flex gap-2">
               {["all", "user", "admin"].map(role => (
                 <button
@@ -169,7 +162,6 @@ const AdminUsers = () => {
           </div>
         </div>
 
-        {/* Users Table */}
         <div className="bg-white rounded-lg shadow overflow-hidden">
           <div className="overflow-x-auto">
             <table className="w-full">
@@ -275,7 +267,6 @@ const AdminUsers = () => {
         </div>
       </div>
 
-      {/* Edit User Modal */}
       {showEditModal && selectedUser && (
         <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50">
           <div className="bg-white rounded-lg max-w-md w-full">

@@ -49,7 +49,6 @@ func GetProducts(w http.ResponseWriter, r *http.Request) {
 	w.Header().Set("Content-Type", "application/json")
 	q := r.URL.Query()
 
-	// pagination
 	page, _ := strconv.Atoi(q.Get("page"))
 	if page < 1 {
 		page = 1
@@ -59,7 +58,6 @@ func GetProducts(w http.ResponseWriter, r *http.Request) {
 		limit = 12
 	}
 
-	// filters
 	category := strings.TrimSpace(q.Get("category"))
 	subcategory := strings.TrimSpace(q.Get("subcategory"))
 	search := strings.TrimSpace(q.Get("search"))
@@ -79,7 +77,6 @@ func GetProducts(w http.ResponseWriter, r *http.Request) {
 		}
 	}
 
-	// sort
 	sort := bson.D{{Key: "createdAt", Value: -1}}
 	switch sortParam {
 	case "price_asc":
@@ -131,13 +128,11 @@ func GetProducts(w http.ResponseWriter, r *http.Request) {
 }
 
 // 🔹 THÊM MỚI: Lấy chi tiết sản phẩm theo ID
-// GetProductByID returns product details by ObjectId
 func GetProductByID(w http.ResponseWriter, r *http.Request) {
 	w.Header().Set("Content-Type", "application/json")
 	params := mux.Vars(r)
 	id := params["id"]
 
-	// Validate ObjectId length first
 	if len(id) != 24 {
 		http.Error(w, "Invalid product ID format (must be 24 characters)", http.StatusBadRequest)
 		return
@@ -318,7 +313,6 @@ func GetRelatedProducts(w http.ResponseWriter, r *http.Request) {
 
 	coll := database.DB.Collection("products")
 
-	// Lấy sản phẩm hiện tại để biết category
 	var currentProduct models.Product
 	err = coll.FindOne(ctx, bson.M{"_id": objectID}).Decode(&currentProduct)
 	if err != nil {
@@ -328,7 +322,6 @@ func GetRelatedProducts(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Tìm sản phẩm cùng category, khác ID
 	filter := bson.M{
 		"category": currentProduct.Category,
 		"_id":      bson.M{"$ne": objectID},
@@ -355,7 +348,6 @@ func GetRelatedProducts(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Trả về mảng rỗng thay vì null nếu không có sản phẩm
 	if products == nil {
 		products = []models.Product{}
 	}

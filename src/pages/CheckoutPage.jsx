@@ -11,7 +11,6 @@ const CheckoutPage = () => {
   const { cart, clearCart } = useContext(CartContext);
   const [loading, setLoading] = useState(false);
 
-  // Thông tin khách hàng
   const [customerInfo, setCustomerInfo] = useState({
     customerName: "",
     customerEmail: "",
@@ -20,16 +19,13 @@ const CheckoutPage = () => {
     note: "",
   });
 
-  // Phương thức thanh toán
   const [paymentMethod, setPaymentMethod] = useState("COD");
 
-  // Tính toán giá
 const items = cart?.items || [];
 const subtotal = items.reduce((sum, item) => sum + item.price * item.qty, 0);
   const shippingFee = subtotal >= 500000 ? 0 : 30000;
   const total = subtotal + shippingFee;
 
-  // Kiểm tra giỏ hàng rỗng
   useEffect(() => {
     if (!items || items.length === 0) {
       toast.info("Giỏ hàng trống, vui lòng thêm sản phẩm!");
@@ -83,12 +79,10 @@ const subtotal = items.reduce((sum, item) => sum + item.price * item.qty, 0);
     setLoading(true);
 
     try {
-      // Lấy userId từ localStorage hoặc context
       const userStr = localStorage.getItem("user");
       const user = userStr ? JSON.parse(userStr) : null;
-      const userId = user?._id || "67..."; // Fallback nếu chưa đăng nhập
+      const userId = user?._id || "67..."; 
 
-      // Chuẩn bị dữ liệu order
       const orderData = {
         userId: userId,
         customerName: customerInfo.customerName,
@@ -112,18 +106,13 @@ const subtotal = items.reduce((sum, item) => sum + item.price * item.qty, 0);
 
       console.log("📦 Order data:", orderData);
 
-      // Gửi request tạo order
       const response = await axios.post(`${API_URL}/api/orders`, orderData);
 
       console.log("✅ Order created:", response.data);
 
-      // Xóa giỏ hàng
       await clearCart();
 
-      // Thông báo thành công
       toast.success("🎉 Đặt hàng thành công!");
-
-      // Chuyển đến trang đơn hàng hoặc trang cảm ơn
       setTimeout(() => {
         navigate(`/order-success/${response.data._id}`);
       }, 1500);
@@ -144,7 +133,6 @@ const subtotal = items.reduce((sum, item) => sum + item.price * item.qty, 0);
   return (
     <div className="min-h-screen bg-gray-50 py-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
         <div className="mb-8">
           <h1 className="text-3xl font-bold text-gray-900">Thanh toán</h1>
           <p className="text-gray-600 mt-2">
@@ -153,9 +141,7 @@ const subtotal = items.reduce((sum, item) => sum + item.price * item.qty, 0);
         </div>
 
         <div className="grid lg:grid-cols-3 gap-8">
-          {/* Left Column - Form */}
           <div className="lg:col-span-2 space-y-6">
-            {/* Thông tin khách hàng */}
             <div className="bg-white rounded-xl shadow-sm p-6">
               <h2 className="text-xl font-bold text-gray-900 mb-6 flex items-center gap-2">
                 <svg
@@ -247,7 +233,6 @@ const subtotal = items.reduce((sum, item) => sum + item.price * item.qty, 0);
               </div>
             </div>
 
-            {/* Phương thức thanh toán */}
             <div className="bg-white rounded-xl shadow-sm p-6">
               <h2 className="text-xl font-bold text-gray-900 mb-6 flex items-center gap-2">
                 <svg
@@ -327,14 +312,11 @@ const subtotal = items.reduce((sum, item) => sum + item.price * item.qty, 0);
             </div>
           </div>
 
-          {/* Right Column - Order Summary */}
           <div className="lg:col-span-1">
             <div className="bg-white rounded-xl shadow-sm p-6 sticky top-8">
               <h2 className="text-xl font-bold text-gray-900 mb-6">
                 Đơn hàng của bạn
               </h2>
-
-              {/* Cart Items */}
               <div className="space-y-4 mb-6 max-h-80 overflow-y-auto">
                 {items.map((item, index) => (
                   <div key={item.productId || index} className="flex gap-4">
@@ -363,7 +345,6 @@ const subtotal = items.reduce((sum, item) => sum + item.price * item.qty, 0);
                 ))}
               </div>
 
-              {/* Price Summary */}
               <div className="border-t pt-4 space-y-3">
                 <div className="flex justify-between text-gray-600">
                   <span>Tạm tính ({cart.length} sản phẩm)</span>
@@ -396,7 +377,6 @@ const subtotal = items.reduce((sum, item) => sum + item.price * item.qty, 0);
                 </div>
               </div>
 
-              {/* Place Order Button */}
               <button
                 onClick={handlePlaceOrder}
                 disabled={loading}
@@ -445,7 +425,6 @@ const subtotal = items.reduce((sum, item) => sum + item.price * item.qty, 0);
                 )}
               </button>
 
-              {/* Security Badges */}
               <div className="mt-6 space-y-2">
                 <div className="flex items-center gap-2 text-sm text-gray-600">
                   <svg

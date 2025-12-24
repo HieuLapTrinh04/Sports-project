@@ -15,7 +15,6 @@ import (
 	"gosporty-backend/database"
 )
 
-// OrderItem - Item trong order
 type OrderItem struct {
 	ProductID     string  `json:"productId" bson:"productId"`
 	Name          string  `json:"name" bson:"name"`
@@ -26,8 +25,6 @@ type OrderItem struct {
 	SelectedSize  string  `json:"selectedSize" bson:"selectedSize"`
 }
 
-// Order - Đơn hàng
-// Order - Đơn hàng
 type Order struct {
 	ID            primitive.ObjectID `json:"_id,omitempty" bson:"_id,omitempty"`
 	UserID        string             `json:"userId,omitempty" bson:"userId,omitempty"`
@@ -55,12 +52,10 @@ func GetOrders(w http.ResponseWriter, r *http.Request) {
 
 	filter := bson.M{}
 
-	// ✅ Ưu tiên lấy userId từ context (từ JWT token qua middleware)
 	if userID, ok := r.Context().Value("userId").(string); ok && userID != "" {
 		filter["userId"] = userID
 		log.Println("✅ Filtering orders for userId from token:", userID)
 	} else if queryUserID := r.URL.Query().Get("userId"); queryUserID != "" {
-		// Fallback: lấy từ query params nếu không có token
 		filter["userId"] = queryUserID
 		log.Println("⚠️ Filtering orders for userId from query:", queryUserID)
 	} else {
@@ -92,7 +87,6 @@ func GetOrders(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Nếu không có orders, trả về array rỗng thay vì null
 	if orders == nil {
 		orders = []Order{}
 	}
@@ -108,7 +102,6 @@ func GetAllOrders(w http.ResponseWriter, r *http.Request) {
 	ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
 	defer cancel()
 
-	// KHÔNG filter gì cả - lấy tất cả orders cho admin
 	opts := options.Find().SetSort(bson.D{{Key: "createdAt", Value: -1}})
 
 	cursor, err := database.DB.Collection("orders").Find(ctx, bson.M{}, opts)
@@ -130,7 +123,6 @@ func GetAllOrders(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Nếu không có orders, trả về array rỗng thay vì null
 	if orders == nil {
 		orders = []Order{}
 	}
@@ -183,7 +175,6 @@ func CreateOrder(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Validation
 	if order.CustomerName == "" || order.CustomerEmail == "" ||
 		order.CustomerPhone == "" || order.Address == "" {
 		w.WriteHeader(http.StatusBadRequest)
@@ -209,12 +200,10 @@ func CreateOrder(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Lấy userId từ context (nếu user đã login)
 	if userID, ok := r.Context().Value("userId").(string); ok && userID != "" {
 		order.UserID = userID
 	}
 
-	// Set default values
 	order.Status = "Chờ xác nhận"
 	if order.PaymentMethod == "" {
 		order.PaymentMethod = "COD"
@@ -222,7 +211,6 @@ func CreateOrder(w http.ResponseWriter, r *http.Request) {
 	order.CreatedAt = time.Now()
 	order.UpdatedAt = time.Now()
 
-	// Set default cho items
 	for i := range order.Items {
 		if order.Items[i].SelectedColor == "" {
 			order.Items[i].SelectedColor = "Mặc định"
@@ -397,7 +385,6 @@ func CancelOrder(w http.ResponseWriter, r *http.Request) {
 	ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
 	defer cancel()
 
-	// Kiểm tra đơn hàng tồn tại
 	var existingOrder Order
 	err = database.DB.Collection("orders").FindOne(ctx, bson.M{"_id": objectID}).Decode(&existingOrder)
 	if err != nil {
@@ -408,7 +395,6 @@ func CancelOrder(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Kiểm tra trạng thái hiện tại - chỉ cho phép hủy đơn "Chờ xác nhận"
 	if existingOrder.Status != "Chờ xác nhận" {
 		w.WriteHeader(http.StatusBadRequest)
 		json.NewEncoder(w).Encode(map[string]string{
@@ -417,7 +403,6 @@ func CancelOrder(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Kiểm tra quyền: user chỉ được hủy đơn của mình
 	if userID, ok := r.Context().Value("userId").(string); ok && userID != "" {
 		if existingOrder.UserID != userID {
 			w.WriteHeader(http.StatusForbidden)
@@ -428,7 +413,6 @@ func CancelOrder(w http.ResponseWriter, r *http.Request) {
 		}
 	}
 
-	// Cập nhật trạng thái và lý do hủy
 	now := time.Now()
 	update := bson.M{
 		"$set": bson.M{
@@ -457,7 +441,6 @@ func CancelOrder(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Lấy đơn hàng đã cập nhật
 	var cancelledOrder Order
 	database.DB.Collection("orders").FindOne(ctx, bson.M{"_id": objectID}).Decode(&cancelledOrder)
 

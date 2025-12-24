@@ -9,7 +9,6 @@ const Navbar = () => {
 
   const { cart } = useContext(CartContext);
 
-  // Tính tổng số lượng
   const getTotalItems = () => {
     return cart.items.reduce((total, item) => total + item.qty, 0);
   };
@@ -27,12 +26,10 @@ const Navbar = () => {
   return (
     <nav className="bg-white shadow-sm fixed top-0 left-0 w-full z-50">
       <div className="max-w-7xl mx-auto flex justify-between items-center py-4 px-6">
-        {/* Logo */}
         <Link to="/" className="text-3xl font-bold text-black tracking-wider">
           GoSporty
         </Link>
 
-        {/* Desktop Menu */}
         <ul className="hidden md:flex space-x-8 uppercase text-sm font-semibold">
           <li>
             <Link to="/" className="hover:text-blue-500">
@@ -61,7 +58,6 @@ const Navbar = () => {
           </li>
         </ul>
 
-        {/* Icons */}
         <div className="hidden md:flex items-center space-x-6 text-xl">
           <Link to="/products" className="hover:text-blue-500">
             🔍
@@ -103,7 +99,6 @@ const Navbar = () => {
           )}
         </div>
 
-        {/* Mobile Menu Button */}
         <button
           className="md:hidden text-2xl"
           onClick={() => setMenuOpen(!menuOpen)}
@@ -112,7 +107,6 @@ const Navbar = () => {
         </button>
       </div>
 
-      {/* Mobile Collapse Menu */}
       {menuOpen && (
         <div className="md:hidden bg-white shadow-md">
           <ul className="flex flex-col items-center space-y-4 py-4 uppercase text-sm">

@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-import api from "../../services/api"; // ✅ Import api service
+import api from "../../services/api"; 
 
 const AdminOrders = () => {
   const [orders, setOrders] = useState([]);
@@ -24,8 +24,6 @@ const AdminOrders = () => {
     try {
       setLoading(true);
       setError(null);
-      
-      // ✅ Kiểm tra user và token
       const token = localStorage.getItem("token");
       const user = JSON.parse(localStorage.getItem("user") || "{}");
       console.log("👤 User:", user);
@@ -34,14 +32,12 @@ const AdminOrders = () => {
       
       console.log("🔄 Fetching orders...");
       
-      // ✅ Gọi endpoint admin (giống Dashboard)
       const response = await api.get("/admin/orders");
       
       console.log("✅ Response:", response);
       console.log("✅ Response data:", response.data);
       console.log("✅ Is Array:", Array.isArray(response.data));
       
-      // ✅ Set orders từ response.data
       const ordersData = Array.isArray(response.data) ? response.data : [];
       console.log("✅ Setting orders:", ordersData.length, "items");
       setOrders(ordersData);
@@ -68,12 +64,10 @@ const AdminOrders = () => {
   const filterOrders = () => {
     let filtered = [...orders];
 
-    // Filter by status
     if (statusFilter !== "all") {
       filtered = filtered.filter(order => order.status === statusFilter);
     }
 
-    // Filter by search term
     if (searchTerm) {
       filtered = filtered.filter(order => {
         const orderId = order._id || "";
@@ -93,10 +87,8 @@ const AdminOrders = () => {
 
   const updateOrderStatus = async (orderId, newStatus) => {
     try {
-      // ✅ Dùng api service
       await api.put(`/orders/${orderId}`, { status: newStatus });
 
-      // Cập nhật local state
       setOrders(orders.map(order =>
         order._id === orderId ? { ...order, status: newStatus } : order
       ));
@@ -163,7 +155,6 @@ const AdminOrders = () => {
 
   return (
     <div className="min-h-screen bg-gray-100">
-      {/* Header */}
       <div className="bg-white shadow">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
@@ -176,7 +167,6 @@ const AdminOrders = () => {
       </div>
 
       <div className="container mx-auto px-4 py-8">
-        {/* Error Message */}
         {error && (
           <div className="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded mb-6">
             <p className="font-bold">Lỗi:</p>
@@ -184,7 +174,6 @@ const AdminOrders = () => {
           </div>
         )}
 
-        {/* Debug Info */}
         {!loading && (
           <div className="bg-blue-50 border border-blue-200 text-blue-700 px-4 py-3 rounded mb-6">
             <p className="text-sm">
@@ -194,10 +183,8 @@ const AdminOrders = () => {
           </div>
         )}
 
-        {/* Filters */}
         <div className="bg-white rounded-lg shadow p-6 mb-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {/* Search */}
             <div>
               <input
                 type="text"
@@ -208,7 +195,6 @@ const AdminOrders = () => {
               />
             </div>
 
-            {/* Status Filter */}
             <div className="flex gap-2 flex-wrap">
               {["all", "Chờ xác nhận", "Đã xác nhận", "Đang giao", "Đã giao", "Đã hủy"].map(status => (
                 <button
@@ -227,7 +213,6 @@ const AdminOrders = () => {
           </div>
         </div>
 
-        {/* Orders Table */}
         <div className="bg-white rounded-lg shadow overflow-hidden">
           <div className="overflow-x-auto">
             <table className="w-full">
@@ -306,11 +291,9 @@ const AdminOrders = () => {
         </div>
       </div>
 
-      {/* Order Detail Modal */}
       {showDetailModal && selectedOrder && (
         <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50">
           <div className="bg-white rounded-lg max-w-2xl w-full max-h-[90vh] overflow-y-auto">
-            {/* Modal Header */}
             <div className="p-6 border-b flex items-center justify-between">
               <h2 className="text-2xl font-bold">
                 Chi tiết đơn hàng #{selectedOrder._id ? selectedOrder._id.slice(-6).toUpperCase() : "N/A"}
@@ -325,9 +308,7 @@ const AdminOrders = () => {
               </button>
             </div>
 
-            {/* Modal Body */}
             <div className="p-6 space-y-6">
-              {/* Customer Info */}
               <div>
                 <h3 className="font-bold text-lg mb-3">Thông tin khách hàng</h3>
                 <div className="bg-gray-50 rounded-lg p-4 space-y-2">
@@ -341,7 +322,6 @@ const AdminOrders = () => {
                 </div>
               </div>
 
-              {/* Order Items */}
               <div>
                 <h3 className="font-bold text-lg mb-3">Sản phẩm</h3>
                 <div className="space-y-2">
@@ -376,7 +356,6 @@ const AdminOrders = () => {
                 </div>
               </div>
 
-              {/* Order Summary */}
               <div className="border-t pt-4">
                 <div className="flex justify-between items-center mb-2">
                   <span>Tổng cộng:</span>
@@ -394,7 +373,6 @@ const AdminOrders = () => {
                 </div>
               </div>
 
-              {/* Update Status */}
               <div>
                 <h3 className="font-bold text-lg mb-3">Cập nhật trạng thái</h3>
                 <div className="flex gap-2 flex-wrap">

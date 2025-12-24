@@ -29,14 +29,13 @@ const Home = () => {
     const fetchProducts = async () => {
       const res = await api.get("/products");
       console.log("API PRODUCTS:", res.data);
-      setProducts(res.data?.products || []); // tránh null
+      setProducts(res.data?.products || []); 
     };
     fetchProducts();
   }, []);
 
   return (
     <div className="bg-white min-h-screen flex flex-col">
-      {/* Navbar */}
       <Navbar />
 
       <main className="flex-grow">
@@ -52,7 +51,6 @@ const Home = () => {
 
         <section className="w-full py-10 pt-2">
           <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {/* Box 1 */}
             <div className="flex items-center justify-center gap-3 bg-gradient-to-r from-blue-700 to-blue-500 text-white py-4 px-6 rounded-lg shadow-md cursor-pointer ">
               <img
                 src="https://go-sporty.monamedia.net/wp-content/uploads/2025/04/ser_1.png"
@@ -66,7 +64,6 @@ const Home = () => {
               </div>
             </div>
 
-            {/* Box 2 */}
             <div className="flex items-center gap-3 justify-center bg-gradient-to-r from-blue-700 to-blue-500 text-white py-4 px-6 rounded-lg shadow-md cursor-pointer ">
               <img
                 src="https://go-sporty.monamedia.net/wp-content/uploads/2025/04/ser_2-1000x999.png"
@@ -80,7 +77,6 @@ const Home = () => {
               </div>
             </div>
 
-            {/* Box 3 */}
             <div className="flex items-center gap-3 justify-center bg-gradient-to-r from-blue-700 to-blue-500 text-white py-4 px-6 rounded-lg shadow-md cursor-pointer ">
               <img
                 src="https://go-sporty.monamedia.net/wp-content/uploads/2025/04/ser_3.webp"
@@ -95,7 +91,6 @@ const Home = () => {
             
             </div>
 
-            {/* Box 4 */}
             <div className="flex items-center gap-3 justify-center bg-gradient-to-r from-blue-700 to-blue-500 text-white py-4 px-6 rounded-lg shadow-md cursor-pointer">
               <img
                 src="https://go-sporty.monamedia.net/wp-content/uploads/2025/04/ser_4.webp"

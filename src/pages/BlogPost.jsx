@@ -5,7 +5,6 @@ import Navbar from "../components/Navbar";
 const BlogPost = () => {
   const { slug } = useParams();
 
-  // Sample blog posts data (giống như trong Blog component)
   const blogPosts = [
     {
       id: 1,
@@ -195,10 +194,8 @@ const BlogPost = () => {
     },
   ];
 
-  // Tìm bài viết theo slug
   const post = blogPosts.find((p) => p.slug === slug);
 
-  // Nếu không tìm thấy bài viết
   if (!post) {
     return (
       <div>
@@ -220,7 +217,6 @@ const BlogPost = () => {
     );
   }
 
-  // Bài viết liên quan (cùng category, khác id)
   const relatedPosts = blogPosts
     .filter((p) => p.category === post.category && p.id !== post.id)
     .slice(0, 3);
@@ -229,7 +225,6 @@ const BlogPost = () => {
     <div>
       <Navbar />
       <div className="min-h-screen bg-gray-50 mt-16">
-        {/* Hero Image */}
         <div className="relative h-96 bg-gray-900">
           <img
             src={post.image}
@@ -292,10 +287,8 @@ const BlogPost = () => {
           </div>
         </div>
 
-        {/* Content */}
         <div className="container mx-auto px-4 py-12">
           <div className="max-w-4xl mx-auto">
-            {/* Breadcrumb */}
             <div className="mb-8">
               <Link
                 to="/blog"
@@ -318,7 +311,6 @@ const BlogPost = () => {
               </Link>
             </div>
 
-            {/* Article Content */}
             <article className="bg-white rounded-lg shadow-md p-8 md:p-12 mb-12">
               <div
                 className="prose prose-lg max-w-none"
@@ -328,7 +320,6 @@ const BlogPost = () => {
                 }}
               />
 
-              {/* Share Buttons */}
               <div className="mt-12 pt-8 border-t border-gray-200">
                 <h3 className="text-lg font-semibold mb-4">Chia sẻ bài viết:</h3>
                 <div className="flex gap-4">
@@ -354,7 +345,6 @@ const BlogPost = () => {
               </div>
             </article>
 
-            {/* Related Posts */}
             {relatedPosts.length > 0 && (
               <div>
                 <h2 className="text-3xl font-bold mb-8">Bài viết liên quan</h2>

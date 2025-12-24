@@ -61,7 +61,6 @@ const ProductQuickView = ({
         error.response?.data?.error || "Không thể tải thông tin sản phẩm"
       );
 
-      // Fallback to using the product prop
       setProductDetail(product);
       if (product.colors?.length > 0) {
         setSelectedColor(product.colors[0]);
@@ -96,7 +95,6 @@ const handleAddToCart = () => {
   addToCart(payload);
   toast.success("✅ Đã thêm vào giỏ hàng!");
   
-  // Đóng modal sau 1s
   setTimeout(() => {
     onClose();
   }, 1000);
@@ -170,7 +168,6 @@ const handleAddToCart = () => {
         className="bg-white rounded-2xl max-w-5xl w-full max-h-[90vh] overflow-y-auto relative animate-slideUp shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
-        {/* Close Button */}
         <button
           onClick={onClose}
           className="absolute top-4 right-4 z-10 bg-white rounded-full p-2 shadow-lg hover:bg-gray-100 transition-colors"
@@ -197,9 +194,7 @@ const handleAddToCart = () => {
         )}
 
         <div className="grid md:grid-cols-2 gap-8 p-8">
-          {/* Left: Images */}
           <div className="space-y-4">
-            {/* Main Image */}
             <div className="aspect-square bg-gray-50 rounded-xl overflow-hidden border-2 border-gray-200 relative">
               <img
                 src={images[selectedImage] || defaultImage}
@@ -216,7 +211,6 @@ const handleAddToCart = () => {
               )}
             </div>
 
-            {/* Thumbnail Images */}
             {images.length > 1 && (
               <div className="grid grid-cols-5 gap-2">
                 {images.map((img, index) => (
@@ -243,9 +237,7 @@ const handleAddToCart = () => {
             )}
           </div>
 
-          {/* Right: Product Info */}
           <div className="space-y-6">
-            {/* Brand & Category */}
             <div className="flex items-center justify-between">
               <p className="text-sm text-gray-500 uppercase tracking-wide">
                 {productDetail?.brand || productDetail?.category || "GOSPORTY"}
@@ -261,7 +253,6 @@ const handleAddToCart = () => {
               )}
             </div>
 
-            {/* Title */}
             <div>
               <h2 className="text-2xl font-bold text-gray-900 mb-3">
                 {productDetail?.name}
@@ -288,7 +279,6 @@ const handleAddToCart = () => {
               </div>
             </div>
 
-            {/* Price */}
             <div className="border-t border-b py-4">
               <div className="flex items-baseline gap-4">
                 <span className="text-3xl font-bold text-red-600">
@@ -303,14 +293,12 @@ const handleAddToCart = () => {
               </div>
             </div>
 
-            {/* Description */}
             <div>
               <p className="text-gray-600 leading-relaxed">
                 {productDetail?.description}
               </p>
             </div>
 
-            {/* Features */}
             {productDetail?.features && productDetail.features.length > 0 && (
               <div className="space-y-2 bg-blue-50 p-4 rounded-lg">
                 <h3 className="font-semibold text-gray-900 flex items-center gap-2">
@@ -351,7 +339,6 @@ const handleAddToCart = () => {
               </div>
             )}
 
-            {/* Color Selection */}
             {productDetail?.colors && productDetail.colors.length > 0 && (
               <div>
                 <label className="block text-sm font-semibold text-gray-900 mb-3">
@@ -378,7 +365,6 @@ const handleAddToCart = () => {
               </div>
             )}
 
-            {/* Size Selection */}
             {productDetail?.sizes && productDetail.sizes.length > 0 && (
               <div>
                 <label className="block text-sm font-semibold text-gray-900 mb-3">
@@ -405,7 +391,6 @@ const handleAddToCart = () => {
               </div>
             )}
 
-            {/* Quantity */}
             <div>
               <label className="block text-sm font-semibold text-gray-900 mb-3">
                 Số lượng:
@@ -479,10 +464,8 @@ const handleAddToCart = () => {
               </div>
             </div>
 
-            {/* Action Buttons */}
             <div className="flex gap-4 pt-4">
               <button
-                // onClick={() => handleAddToCart()}
                 onClick={handleAddToCart}
                 disabled={productDetail?.stock <= 0}
                 className="flex-1 bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors flex items-center justify-center gap-2 disabled:bg-gray-300 disabled:cursor-not-allowed shadow-lg"
@@ -511,7 +494,6 @@ const handleAddToCart = () => {
               </Link>
             </div>
 
-            {/* Policies */}
             <div className="grid grid-cols-2 gap-4 pt-4 border-t">
               <div className="flex items-start gap-3">
                 <svg
@@ -556,7 +538,6 @@ const handleAddToCart = () => {
         </div>
       </div>
 
-      {/* Custom Styles for Animations */}
       <style>{`
         @keyframes fadeIn {
           from {

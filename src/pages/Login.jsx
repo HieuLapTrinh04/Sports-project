@@ -75,16 +75,13 @@ const Login = () => {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
-      {/* Background Pattern */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-0 left-0 w-96 h-96 bg-blue-500 rounded-full filter blur-3xl"></div>
         <div className="absolute bottom-0 right-0 w-96 h-96 bg-orange-500 rounded-full filter blur-3xl"></div>
       </div>
 
-      {/* Login Card */}
       <div className="max-w-md w-full relative z-10">
         <div className="bg-white rounded-2xl shadow-2xl overflow-hidden">
-          {/* Header với gradient thể thao */}
           <div className="bg-gradient-to-r from-blue-600 to-orange-500 px-8 py-10 text-center">
             <div className="inline-flex items-center justify-center w-16 h-16 bg-white rounded-full mb-4 shadow-lg">
               <svg className="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -99,7 +96,6 @@ const Login = () => {
             </p>
           </div>
 
-          {/* Form */}
           <div className="px-8 py-8">
             <form onSubmit={handleSubmit} className="space-y-5">
               {error && (
@@ -113,7 +109,6 @@ const Login = () => {
                 </div>
               )}
 
-              {/* Email Input */}
               <div>
                 <label htmlFor="email" className="block text-sm font-semibold text-gray-700 mb-2">
                   Email
@@ -138,7 +133,6 @@ const Login = () => {
                 </div>
               </div>
 
-              {/* Password Input */}
               <div>
                 <label htmlFor="password" className="block text-sm font-semibold text-gray-700 mb-2">
                   Mật khẩu
@@ -163,7 +157,6 @@ const Login = () => {
                 </div>
               </div>
 
-              {/* Remember & Forgot */}
               <div className="flex items-center justify-between">
                 <div className="flex items-center">
                   <input
@@ -184,7 +177,6 @@ const Login = () => {
                 </div>
               </div>
 
-              {/* Submit Button */}
               <button
                 type="submit"
                 disabled={loading}
@@ -224,7 +216,6 @@ const Login = () => {
                 )}
               </button>
 
-              {/* Divider */}
               <div className="relative my-6">
                 <div className="absolute inset-0 flex items-center">
                   <div className="w-full border-t border-gray-300"></div>
@@ -233,8 +224,6 @@ const Login = () => {
                   <span className="px-4 bg-white text-gray-500 font-medium">Hoặc</span>
                 </div>
               </div>
-
-              {/* Register Link */}
               <div className="text-center">
                 <p className="text-sm text-gray-600">
                   Chưa có tài khoản?{" "}
@@ -250,7 +239,6 @@ const Login = () => {
           </div>
         </div>
 
-        {/* Footer Text */}
         <p className="mt-6 text-center text-sm text-gray-300">
           Bằng việc đăng nhập, bạn đồng ý với{" "}
           <a href="#" className="text-blue-300 hover:text-blue-200 underline">

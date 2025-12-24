@@ -11,7 +11,6 @@ const AdminLayout = () => {
 
   return (
     <div className="flex h-screen bg-gray-100">
-      {/* Sidebar */}
       <div className="w-64 bg-gray-800 text-white">
         <div className="p-6">
           <h1 className="text-2xl font-bold">GoSporty Admin</h1>
@@ -80,7 +79,6 @@ const AdminLayout = () => {
         </nav>
       </div>
 
-      {/* Main Content */}
       <div className="flex-1 overflow-auto">
         <Outlet />
         

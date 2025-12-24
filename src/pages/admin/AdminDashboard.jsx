@@ -1,10 +1,10 @@
 import React, { useState, useEffect, useCallback } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import api from "../../services/api"; // ✅ SỬA 1: Import dịch vụ api
+import api from "../../services/api"; 
 
 const AdminDashboard = () => {
   const navigate = useNavigate();
-  const [loading, setLoading] = useState(true); // ✅ SỬA 2: Bắt đầu là true
+  const [loading, setLoading] = useState(true);
   const [stats, setStats] = useState({
     totalRevenue: 0,
     totalOrders: 0,
@@ -17,19 +17,16 @@ const AdminDashboard = () => {
   const [recentOrders, setRecentOrders] = useState([]);
   const [topProducts, setTopProducts] = useState([]);
 
-  // ✅ SỬA 3: Bọc fetchDashboardData trong useCallback
   const fetchDashboardData = useCallback(async () => {
     try {
       setLoading(true);
 
-      // ✅ SỬA 4: Chạy 3 API song song để tải nhanh hơn
       const [statsRes, ordersRes, productsRes] = await Promise.allSettled([
         api.get("/admin/stats"),
         api.get("/admin/orders/recent"),
         api.get("/admin/products/top"),
       ]);
 
-      // Xử lý Stats
       if (statsRes.status === "fulfilled") {
         console.log("✅ Stats:", statsRes.value.data);
         setStats(statsRes.value.data);
@@ -37,7 +34,6 @@ const AdminDashboard = () => {
         console.error("❌ Stats fetch error:", statsRes.reason);
       }
 
-      // Xử lý Orders
       if (
         ordersRes.status === "fulfilled" &&
         Array.isArray(ordersRes.value.data)
@@ -51,8 +47,6 @@ const AdminDashboard = () => {
         );
         setRecentOrders([]);
       }
-
-      // Xử lý Top Products
       if (
         productsRes.status === "fulfilled" &&
         Array.isArray(productsRes.value.data)
@@ -68,23 +62,20 @@ const AdminDashboard = () => {
       }
     } catch (error) {
       console.error("❌ Error fetching dashboard data:", error);
-      // Lỗi chung (ví dụ: lỗi mạng)
     } finally {
-      setLoading(false); // ✅ SỬA 5: Luôn tắt loading dù thành công hay thất bại
+      setLoading(false);
     }
-  }, []); // Thêm mảng dependency rỗng
+  }, []);
 
   useEffect(() => {
-    // Check if user is admin
     const user = JSON.parse(localStorage.getItem("user") || "{}");
     if (!user.isAdmin) {
       navigate("/");
       return;
     }
 
-    // Fetch dashboard data from API
     fetchDashboardData();
-  }, [navigate, fetchDashboardData]); // ✅ SỬA 6: Thêm fetchDashboardData vào dependencies
+  }, [navigate, fetchDashboardData]);
 
   const formatCurrency = (amount) => {
     return new Intl.NumberFormat("vi-VN", {
@@ -121,14 +112,11 @@ const AdminDashboard = () => {
 
   return (
     <div className="p-8 bg-gray-50 min-h-screen">
-      {/* Page Header */}
       <div className="mb-8">
         <h1 className="text-3xl font-bold text-gray-800">Dashboard</h1>
         <p className="text-gray-600 mt-1">Tổng quan hệ thống GoSporty</p>
       </div>
-      {/* Stats Cards */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
-        {/* Total Revenue */}
         <div className="bg-white rounded-lg shadow p-6">
           <div className="flex items-center justify-between">
             <div>
@@ -159,7 +147,6 @@ const AdminDashboard = () => {
           </div>
         </div>
 
-        {/* Total Orders */}
         <div className="bg-white rounded-lg shadow p-6">
           <div className="flex items-center justify-between">
             <div>
@@ -190,7 +177,6 @@ const AdminDashboard = () => {
           </div>
         </div>
 
-        {/* Total Users */}
         <div className="bg-white rounded-lg shadow p-6">
           <div className="flex items-center justify-between">
             <div>
@@ -221,7 +207,6 @@ const AdminDashboard = () => {
           </div>
         </div>
 
-        {/* Total Products */}
         <div className="bg-white rounded-lg shadow p-6">
           <div className="flex items-center justify-between">
             <div>
@@ -254,7 +239,6 @@ const AdminDashboard = () => {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-        {/* Recent Orders */}
         <div className="lg:col-span-2 bg-white rounded-lg shadow">
           <div className="p-6 border-b">
             <div className="flex items-center justify-between">
@@ -356,7 +340,6 @@ const AdminDashboard = () => {
           </div>
         </div>
 
-        {/* Top Products */}
         <div className="bg-white rounded-lg shadow">
           <div className="p-6 border-b">
             <h2 className="text-xl font-bold">Sản phẩm bán chạy</h2>
@@ -367,11 +350,10 @@ const AdminDashboard = () => {
               <div className="space-y-4">
                 {topProducts.map((product) => (
                   <div
-                    key={product._id || product.id} // Sửa key
+                    key={product._id || product.id} 
                     className="flex items-center gap-4"
                   >
                     <img
-                      // ✅ SỬA 7: Kiểm tra URL an toàn hơn
                       src={
                         product?.image && product.image.startsWith("http")
                           ? product.image
@@ -430,7 +412,6 @@ const AdminDashboard = () => {
         </div>
       </div>
 
-      {/* Quick Actions */}
       <div className="mt-8 grid grid-cols-1 md:grid-cols-4 gap-4">
         <Link
           to="/admin/products"
@@ -493,7 +474,7 @@ const AdminDashboard = () => {
         </Link>
 
         <Link
-          to="/admin/reports" // Giả sử bạn sẽ tạo route này
+          to="/admin/reports"
           className="bg-white rounded-lg shadow p-6 hover:shadow-lg transition text-center"
         >
           <svg

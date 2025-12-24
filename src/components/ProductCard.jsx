@@ -8,7 +8,6 @@ const ProductCard = ({ product, onAddToCart, onQuickView }) => {
 
   if (!product) return null;
 
-  // Lấy ID đúng format
   const productId = product._id?.$oid || product._id;
   
   const img = product.image || product.images?.[0] || "/no-image.png";
@@ -36,7 +35,6 @@ const ProductCard = ({ product, onAddToCart, onQuickView }) => {
   return (
     <>
       <div className="group relative bg-white shadow-sm rounded-lg overflow-hidden hover:shadow-xl transition-all duration-300 border border-gray-100">
-        {/* Product Image */}
         <Link to={`/product/${productId}`} className="block">
           <div className="relative w-full aspect-square overflow-hidden bg-gray-50">
             <img
@@ -45,17 +43,14 @@ const ProductCard = ({ product, onAddToCart, onQuickView }) => {
               className="w-full h-full object-contain p-4 transform transition-transform duration-500 group-hover:scale-110"
             />
             
-            {/* Discount Badge */}
             {product.discount > 0 && (
               <div className="absolute top-3 left-3 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold">
                 -{product.discount}%
               </div>
             )}
             
-            {/* Hover Overlay */}
             <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-10 transition-all duration-300 flex items-center justify-center">
               <div className="flex flex-col gap-3 opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
-                {/* Quick View Button */}
                 <button
                   onClick={handleQuickView}
                   className="bg-white shadow-lg p-3 rounded-full hover:bg-blue-600 hover:text-white transition-colors duration-200"
@@ -66,7 +61,6 @@ const ProductCard = ({ product, onAddToCart, onQuickView }) => {
                   </svg>
                 </button>
 
-                {/* Add to Cart Button */}
                 <button
                   onClick={handleAddToCart}
                   className="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700 transition-colors duration-200 text-sm font-medium shadow-lg"
@@ -78,7 +72,6 @@ const ProductCard = ({ product, onAddToCart, onQuickView }) => {
           </div>
         </Link>
 
-        {/* Product Info */}
         <div className="p-4">
           <p className="text-gray-400 uppercase text-xs mb-1 line-clamp-1">
             {product.category || "Phụ kiện thể thao"}
@@ -100,7 +93,6 @@ const ProductCard = ({ product, onAddToCart, onQuickView }) => {
             )}
           </div>
           
-          {/* Rating */}
           {product.rating > 0 && (
             <div className="flex items-center gap-1 mt-2">
               <div className="flex text-yellow-400 text-xs">
@@ -116,7 +108,6 @@ const ProductCard = ({ product, onAddToCart, onQuickView }) => {
         </div>
       </div>
 
-      {/* Quick View Modal */}
       {showQuickView && (
         <ProductQuickView
           product={product}

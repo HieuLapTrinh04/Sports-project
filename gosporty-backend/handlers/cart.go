@@ -32,11 +32,9 @@ type Cart struct {
 
 var cartCollection *mongo.Collection
 
-// InitCartCollection - Khởi tạo collection
 func InitCartCollection(db *mongo.Database) {
 	cartCollection = db.Collection("carts")
 
-	// Tạo index cho userId
 	ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
 	defer cancel()
 
@@ -53,7 +51,6 @@ func InitCartCollection(db *mongo.Database) {
 	}
 }
 
-// GetUserIDFromContext - Helper để lấy userID từ context
 func GetUserIDFromContext(r *http.Request) (string, bool) {
 	userID := r.Context().Value("userId")
 	if userID == nil {
@@ -82,7 +79,6 @@ func GetCart(w http.ResponseWriter, r *http.Request) {
 	var cart Cart
 	err := cartCollection.FindOne(ctx, bson.M{"userId": userID}).Decode(&cart)
 	if err == mongo.ErrNoDocuments {
-		// Chưa có cart -> trả về cart rỗng
 		w.WriteHeader(http.StatusOK)
 		json.NewEncoder(w).Encode(Cart{Items: []CartItem{}})
 		return
@@ -107,12 +103,8 @@ func AddToCart(w http.ResponseWriter, r *http.Request) {
 		w.WriteHeader(http.StatusOK)
 		return
 	}
-
-	// ✅ FIX: Cho phép add cart cả khi chưa login (optional auth)
 	userID, ok := GetUserIDFromContext(r)
 	if !ok {
-		// Nếu không có userID -> trả về thông báo cần login
-		// Frontend sẽ fallback về localStorage
 		w.WriteHeader(http.StatusUnauthorized)
 		json.NewEncoder(w).Encode(map[string]string{"error": "Please login to sync cart"})
 		return
@@ -128,14 +120,12 @@ func AddToCart(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Validate
 	if newItem.ProductID == "" || newItem.Qty < 1 {
 		w.WriteHeader(http.StatusBadRequest)
 		json.NewEncoder(w).Encode(map[string]string{"error": "Invalid product data"})
 		return
 	}
 
-	// Set defaults
 	if newItem.SelectedColor == "" {
 		newItem.SelectedColor = "Mặc định"
 	}
@@ -149,7 +139,6 @@ func AddToCart(w http.ResponseWriter, r *http.Request) {
 	err := cartCollection.FindOne(ctx, bson.M{"userId": userID}).Decode(&cart)
 
 	if err == mongo.ErrNoDocuments {
-		// Tạo cart mới
 		cart = Cart{
 			UserID:    userID,
 			Items:     []CartItem{newItem},
@@ -171,7 +160,6 @@ func AddToCart(w http.ResponseWriter, r *http.Request) {
 		json.NewEncoder(w).Encode(map[string]string{"error": "Database error"})
 		return
 	} else {
-		// Cart đã tồn tại - kiểm tra item đã có chưa
 		found := false
 		for i := range cart.Items {
 			if cart.Items[i].ProductID == newItem.ProductID &&
@@ -186,14 +174,12 @@ func AddToCart(w http.ResponseWriter, r *http.Request) {
 		}
 
 		if !found {
-			// Item chưa có -> thêm mới
 			cart.Items = append(cart.Items, newItem)
 			log.Println("✅ Added new item to cart")
 		}
 
 		cart.UpdatedAt = time.Now()
 
-		// Update cart
 		_, err = cartCollection.UpdateOne(
 			ctx,
 			bson.M{"userId": userID},
@@ -217,7 +203,6 @@ func AddToCart(w http.ResponseWriter, r *http.Request) {
 	json.NewEncoder(w).Encode(cart)
 }
 
-// UpdateCartItem - Cập nhật số lượng item
 func UpdateCartItem(w http.ResponseWriter, r *http.Request) {
 	w.Header().Set("Content-Type", "application/json")
 
@@ -257,7 +242,6 @@ func UpdateCartItem(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Tìm và update item
 	found := false
 	newItems := []CartItem{}
 
@@ -270,7 +254,6 @@ func UpdateCartItem(w http.ResponseWriter, r *http.Request) {
 				item.Qty = updateData.Qty
 				newItems = append(newItems, item)
 			}
-			// Nếu qty < 1 thì không add vào newItems (xóa item)
 			found = true
 		} else {
 			newItems = append(newItems, item)
@@ -348,7 +331,6 @@ func RemoveItem(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Remove item
 	newItems := []CartItem{}
 	for _, item := range cart.Items {
 		if !(item.ProductID == removeData.ProductID &&

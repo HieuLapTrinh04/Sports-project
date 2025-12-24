@@ -30,11 +30,6 @@ const BannerSlider = () => {
       >
         {slides.map((slide, i) => (
           <SwiperSlide key={i}>
-            {/* <div
-            className="w-full h-full bg-cover bg-center flex items-center justify-center text-white"
-            style={{ backgroundImage: `url(${slide.img})` }}
-          >
-          </div> */}
             <img
               src={slide.img}
               alt={`slide-${i}`}

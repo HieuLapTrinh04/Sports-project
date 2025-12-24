@@ -23,12 +23,10 @@ const OrdersPage = () => {
     try {
       const userId = localStorage.getItem("userId");
       
-      // Gọi API với userId trong query params
       const response = await axios.get(
         `${API_URL}/api/orders?userId=${userId}`
       );
       
-      // Mapping trạng thái tiếng Việt sang tiếng Anh
       const normalizedOrders = response.data.map(order => ({
         ...order,
         status: normalizeStatus(order.status)
@@ -42,7 +40,6 @@ const OrdersPage = () => {
     }
   };
 
-  // Hàm chuyển đổi trạng thái
   const normalizeStatus = (status) => {
     const statusMap = {
       "Chờ xác nhận": "pending",
@@ -55,21 +52,18 @@ const OrdersPage = () => {
     return statusMap[status] || status.toLowerCase();
   };
 
-  // Mở modal hủy đơn
   const handleOpenCancelModal = (order) => {
     setSelectedOrder(order);
     setCancelReason("");
     setShowCancelModal(true);
   };
 
-  // Đóng modal
   const handleCloseCancelModal = () => {
     setShowCancelModal(false);
     setSelectedOrder(null);
     setCancelReason("");
   };
 
-  // Hủy đơn hàng
   const handleCancelOrder = async () => {
     if (!cancelReason.trim()) {
       alert("Vui lòng chọn lý do hủy đơn");
@@ -87,7 +81,6 @@ const OrdersPage = () => {
       );
 
       if (response.data) {
-        // Cập nhật lại danh sách đơn hàng
         const updatedOrders = orders.map(order => 
           order._id === selectedOrder._id 
             ? { ...order, status: "cancelled", cancelReason: cancelReason }
@@ -161,7 +154,6 @@ const OrdersPage = () => {
     }
   };
 
-  // Filter orders
   const filteredOrders = orders.filter((order) => {
     const matchStatus =
       filterStatus === "all" || order.status.toLowerCase() === filterStatus;
@@ -171,7 +163,6 @@ const OrdersPage = () => {
     return matchStatus && matchSearch;
   });
 
-  // Tính toán số lượng đơn hàng theo trạng thái
   const getOrderCountByStatus = (status) => {
     if (status === "all") return orders.length;
     return orders.filter((o) => o.status.toLowerCase() === status.toLowerCase()).length;
@@ -222,7 +213,6 @@ const OrdersPage = () => {
       <Navbar />
       <div className="min-h-screen bg-gray-50 py-8 mt-14">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          {/* Header */}
           <div className="mb-8">
             <h1 className="text-3xl font-bold text-gray-900 mb-2">
               Đơn hàng của tôi
@@ -232,10 +222,8 @@ const OrdersPage = () => {
             </p>
           </div>
 
-          {/* Search and Filter */}
           <div className="bg-white rounded-lg shadow-sm p-6 mb-6">
             <div className="flex flex-col lg:flex-row gap-4">
-              {/* Search */}
               <div className="flex-1">
                 <div className="relative">
                   <input
@@ -261,7 +249,6 @@ const OrdersPage = () => {
                 </div>
               </div>
 
-              {/* Status Filter */}
               <div className="flex gap-2 overflow-x-auto pb-2 lg:pb-0">
                 {statusOptions.map((option) => (
                   <button
@@ -281,7 +268,6 @@ const OrdersPage = () => {
             </div>
           </div>
 
-          {/* Orders List */}
           {filteredOrders.length === 0 ? (
             <div className="bg-white rounded-lg shadow-sm p-12 text-center">
               <svg
@@ -334,7 +320,6 @@ const OrdersPage = () => {
                   key={order._id}
                   className="bg-white rounded-lg shadow-sm hover:shadow-md transition overflow-hidden"
                 >
-                  {/* Order Header */}
                   <div className="bg-gradient-to-r from-gray-50 to-gray-100 px-6 py-4 border-b">
                     <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
                       <div className="flex items-center gap-4">
@@ -367,7 +352,6 @@ const OrdersPage = () => {
                     </div>
                   </div>
 
-                  {/* Order Items */}
                   <div className="p-6">
                     <div className="space-y-4 mb-4">
                       {order.items.map((item, index) => (
@@ -401,7 +385,6 @@ const OrdersPage = () => {
                       ))}
                     </div>
 
-                    {/* Order Footer */}
                     <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 pt-4 border-t">
                       <div className="flex flex-col sm:flex-row gap-4 text-sm">
                         <div>
@@ -449,7 +432,6 @@ const OrdersPage = () => {
             </div>
           )}
 
-          {/* Summary Stats */}
           {orders.length > 0 && (
             <div className="mt-8 grid grid-cols-1 md:grid-cols-4 gap-4">
               <div className="bg-white rounded-lg shadow-sm p-6">
@@ -571,11 +553,9 @@ const OrdersPage = () => {
         </div>
       </div>
 
-      {/* Cancel Order Modal */}
       {showCancelModal && (
         <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
           <div className="bg-white rounded-2xl shadow-2xl max-w-md w-full max-h-[90vh] overflow-y-auto">
-            {/* Header */}
             <div className="bg-gradient-to-r from-red-500 to-red-600 px-6 py-4 rounded-t-2xl">
               <div className="flex items-center justify-between">
                 <h3 className="text-xl font-bold text-white flex items-center gap-2">
@@ -595,9 +575,7 @@ const OrdersPage = () => {
               </div>
             </div>
 
-            {/* Body */}
             <div className="p-6">
-              {/* Order Info */}
               <div className="bg-gray-50 rounded-lg p-4 mb-6">
                 <p className="text-sm text-gray-600 mb-1">Mã đơn hàng</p>
                 <p className="font-bold text-gray-900">#{selectedOrder?._id.slice(-8)}</p>
@@ -605,7 +583,6 @@ const OrdersPage = () => {
                 <p className="font-bold text-red-600 text-lg">{formatPrice(selectedOrder?.total)}₫</p>
               </div>
 
-              {/* Cancel Reason */}
               <div className="mb-6">
                 <label className="block text-sm font-semibold text-gray-700 mb-3">
                   Vui lòng chọn lý do hủy đơn <span className="text-red-500">*</span>
@@ -634,7 +611,6 @@ const OrdersPage = () => {
                 </div>
               </div>
 
-              {/* Warning */}
               <div className="bg-yellow-50 border-l-4 border-yellow-400 p-4 mb-6">
                 <div className="flex">
                   <svg className="w-5 h-5 text-yellow-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
@@ -649,7 +625,6 @@ const OrdersPage = () => {
                 </div>
               </div>
 
-              {/* Actions */}
               <div className="flex gap-3">
                 <button
                   onClick={handleCloseCancelModal}

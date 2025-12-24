@@ -1,5 +1,5 @@
 import React, { useEffect, useState, useCallback } from "react";
-import api from "../services/api"; // your axios instance
+import api from "../services/api"; 
 import ProductCard from "../components/ProductCard";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
@@ -59,7 +59,6 @@ export default function ProductsPage() {
     [category, subcategory, sort, search, limit]
   );
 
-  // debounce search input
   const debouncedSearch = useCallback(
     debounce((val) => {
       setPage(1);
@@ -77,7 +76,6 @@ export default function ProductsPage() {
     return () => debouncedSearch.cancel();
   }, [search, debouncedSearch]);
 
-  // when category or sort changes, fetch page 1
   useEffect(() => {
     setPage(1);
     fetchProducts(1);
@@ -88,7 +86,6 @@ export default function ProductsPage() {
       <Navbar />
       <div className="pt-20 max-w-7xl mx-auto px-4">
         <div className="flex gap-6">
-          {/* Sidebar */}
           <aside className="w-64 hidden lg:block">
             <div className="bg-white p-4 rounded shadow">
               <h4 className="font-semibold mb-3">Danh mục</h4>
@@ -123,9 +120,7 @@ export default function ProductsPage() {
             </div>
           </aside>
 
-          {/* Main */}
           <main className="flex-1">
-            {/* Controls */}
             <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3 mb-4">
               <div className="flex items-center gap-3">
                 <input
@@ -151,7 +146,6 @@ export default function ProductsPage() {
               </div>
             </div>
 
-            {/* Product grid */}
             {loading ? (
               <div className="text-center py-20">Loading...</div>
             ) : (
@@ -162,7 +156,6 @@ export default function ProductsPage() {
               </div>
             )}
 
-            {/* Pagination */}
             <div className="flex items-center justify-center gap-2 mt-6">
               <button
                 disabled={page <= 1}

@@ -52,7 +52,6 @@ const OrderSuccessPage = () => {
   return (
     <div className="min-h-screen bg-gray-50 py-12">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Success Animation */}
         <div className="text-center mb-8">
           <div className="inline-flex items-center justify-center w-24 h-24 bg-green-100 rounded-full mb-6 animate-bounce">
             <svg
@@ -77,7 +76,6 @@ const OrderSuccessPage = () => {
           </p>
         </div>
 
-        {/* Order Info Card */}
         {order && (
           <div className="bg-white rounded-2xl shadow-lg overflow-hidden mb-6">
             <div className="bg-gradient-to-r from-blue-600 to-blue-700 px-8 py-6 text-white">
@@ -96,7 +94,6 @@ const OrderSuccessPage = () => {
             </div>
 
             <div className="p-8">
-              {/* Timeline */}
               <div className="mb-8">
                 <h3 className="text-lg font-bold text-gray-900 mb-4">
                   Quy trình xử lý đơn hàng
@@ -148,7 +145,6 @@ const OrderSuccessPage = () => {
                 </div>
               </div>
 
-              {/* Customer Info */}
               <div className="grid md:grid-cols-2 gap-6 mb-8">
                 <div className="bg-gray-50 p-5 rounded-xl">
                   <h3 className="font-bold text-gray-900 mb-3 flex items-center gap-2">
@@ -185,7 +181,6 @@ const OrderSuccessPage = () => {
                 </div>
               </div>
 
-              {/* Order Items */}
               <div className="border-t pt-6">
                 <h3 className="font-bold text-gray-900 mb-4">Chi tiết đơn hàng</h3>
                 <div className="space-y-4">
@@ -213,7 +208,6 @@ const OrderSuccessPage = () => {
                 </div>
               </div>
 
-              {/* Payment Summary */}
               <div className="border-t mt-6 pt-6">
                 <div className="space-y-3">
                   <div className="flex justify-between text-gray-600">
@@ -230,7 +224,6 @@ const OrderSuccessPage = () => {
           </div>
         )}
 
-        {/* Action Buttons */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link
             to="/products"
@@ -253,7 +246,6 @@ const OrderSuccessPage = () => {
           </Link>
         </div>
 
-        {/* Support Info */}
         <div className="mt-12 bg-blue-50 border border-blue-200 rounded-xl p-6">
           <div className="flex items-start gap-4">
             <svg className="w-8 h-8 text-blue-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">

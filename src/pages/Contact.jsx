@@ -19,7 +19,6 @@ const Contact = () => {
       ...prev,
       [name]: value,
     }));
-    // Clear error when user types
     if (errors[name]) {
       setErrors((prev) => ({
         ...prev,
@@ -70,13 +69,10 @@ const Contact = () => {
       return;
     }
 
-    // Simulate API call
     console.log("Form submitted:", formData);
 
-    // Show success message
     setSubmitted(true);
 
-    // Reset form
     setFormData({
       name: "",
       email: "",
@@ -85,7 +81,6 @@ const Contact = () => {
       message: "",
     });
 
-    // Hide success message after 5 seconds
     setTimeout(() => {
       setSubmitted(false);
     }, 5000);
@@ -95,7 +90,6 @@ const Contact = () => {
     <div>
       <Navbar></Navbar>
       <div className="min-h-screen bg-gray-50 mt-16">
-        {/* Hero Section */}
         <div className="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-20">
           <div className="container mx-auto px-4">
             <h1 className="text-4xl md:text-5xl font-bold mb-4 text-center">
@@ -110,9 +104,7 @@ const Contact = () => {
 
         <div className="container mx-auto px-4 py-12">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            {/* Contact Info */}
             <div className="lg:col-span-1 space-y-6">
-              {/* Store Info */}
               <div className="bg-white rounded-lg shadow-md p-6">
                 <h3 className="text-xl font-bold mb-4 flex items-center gap-2">
                   <svg
@@ -226,7 +218,6 @@ const Contact = () => {
                 </div>
               </div>
 
-              {/* Social Media */}
               <div className="bg-white rounded-lg shadow-md p-6">
                 <h3 className="text-xl font-bold mb-4">Theo Dõi Chúng Tôi</h3>
                 <div className="flex gap-4">
@@ -281,7 +272,6 @@ const Contact = () => {
                 </div>
               </div>
 
-              {/* Map */}
               <div className="bg-white rounded-lg shadow-md p-6">
                 <h3 className="text-xl font-bold mb-4">Bản Đồ</h3>
                 <div className="aspect-video bg-gray-200 rounded-lg overflow-hidden">
@@ -298,7 +288,6 @@ const Contact = () => {
               </div>
             </div>
 
-            {/* Contact Form */}
             <div className="lg:col-span-2">
               <div className="bg-white rounded-lg shadow-md p-8">
                 <h2 className="text-2xl font-bold mb-6">
@@ -330,7 +319,6 @@ const Contact = () => {
 
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {/* Name */}
                     <div>
                       <label className="block text-gray-700 font-semibold mb-2">
                         Họ và tên <span className="text-red-500">*</span>
@@ -354,7 +342,6 @@ const Contact = () => {
                       )}
                     </div>
 
-                    {/* Email */}
                     <div>
                       <label className="block text-gray-700 font-semibold mb-2">
                         Email <span className="text-red-500">*</span>
@@ -380,7 +367,6 @@ const Contact = () => {
                   </div>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {/* Phone */}
                     <div>
                       <label className="block text-gray-700 font-semibold mb-2">
                         Số điện thoại <span className="text-red-500">*</span>
@@ -404,7 +390,6 @@ const Contact = () => {
                       )}
                     </div>
 
-                    {/* Subject */}
                     <div>
                       <label className="block text-gray-700 font-semibold mb-2">
                         Chủ đề <span className="text-red-500">*</span>
@@ -435,7 +420,6 @@ const Contact = () => {
                     </div>
                   </div>
 
-                  {/* Message */}
                   <div>
                     <label className="block text-gray-700 font-semibold mb-2">
                       Nội dung tin nhắn <span className="text-red-500">*</span>
@@ -459,7 +443,6 @@ const Contact = () => {
                     )}
                   </div>
 
-                  {/* Submit Button */}
                   <button
                     type="submit"
                     className="w-full bg-blue-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-blue-700 transition duration-300 flex items-center justify-center gap-2"
