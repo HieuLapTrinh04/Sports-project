@@ -1,0 +1,51 @@
+[{
+  "_id": {
+    "$oid": "69078534684ef3b3498b863f"
+  },
+  "email": "quobao123@gmail.com",
+  "password": "$2a$10$IehANoBJMLytfG6oNw2XdeiRnOyMWiu4WN.LDR2sbq0zeNCjjnx2y",
+  "name": "quocbao"
+},
+{
+  "_id": {
+    "$oid": "690785b9684ef3b3498b8641"
+  },
+  "email": "buihieu@gmail.com",
+  "password": "$2a$10$sjmzKZz.j5TO07jw7.gmV.Me71ZGsKcmIHmlUnIhlthtmrVq8j9g2",
+  "name": "buihieu"
+},
+{
+  "_id": {
+    "$oid": "690785f2684ef3b3498b8643"
+  },
+  "email": "hieubuibui@gmail.com",
+  "password": "$2a$10$K/X8BdWxutyghqq8I06HpeMAetRH7s90270Mm5s4yjwM52rr815BC",
+  "name": "hieubui"
+},
+{
+  "_id": {
+    "$oid": "6909c30a3fdb7cbaa607e37a"
+  },
+  "email": "admin@gmail.com",
+  "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+  "name": "Admin GoSporty",
+  "isAdmin": true
+},
+{
+  "_id": {
+    "$oid": "692e77726ba41dbbf24fc728"
+  },
+  "email": "huunhan@gmail.com",
+  "password": "$2a$10$2aDrBjq8C5Ik2/oljCcYJe6tuNNSvuvmTS/6deUCnmHuxuX.PS036",
+  "name": "huu nhan",
+  "isAdmin": false
+},
+{
+  "_id": {
+    "$oid": "692f0ecdda620669e0642bd0"
+  },
+  "email": "buihieu2004@gmail.com",
+  "password": "$2a$10$WGudru.PvKQ/k4D452CD5OoB.StV1o/inxaqKLTKctSCknJtSgD1m",
+  "name": "bùi hiếu",
+  "isAdmin": false
+}]

@@ -1,0 +1,1232 @@
+[{
+  "_id": {
+    "$oid": "69057be71ff566e3e84b93e2"
+  },
+  "name": "Bình Nước Thể Thao 1L Chống Rò Rỉ",
+  "description": "Dung tích 1 lít, chất liệu Tritan cao cấp, chống rò rỉ, có vạch đo ml và dây xách tiện lợi.",
+  "price": 165000,
+  "originalPrice": 200000,
+  "discount": 18,
+  "image": "https://bizweb.dktcdn.net/thumb/large/100/479/165/products/binh-nuoc-the-thao-laken-classic-1l-granite-1689583080516.jpg?v=1689583087823",
+  "images": [
+    "https://bizweb.dktcdn.net/thumb/large/100/479/165/products/binh-nuoc-the-thao-laken-classic-1l-granite-1689583080516.jpg?v=1689583087823",
+    "https://bizweb.dktcdn.net/thumb/large/100/479/165/products/binh-nuoc-the-thao-laken-classic-1l-blue-1689583080507.jpg?v=1689583085517",
+    "https://bizweb.dktcdn.net/thumb/large/100/479/165/products/binh-nuoc-the-thao-laken-classic-1l-yellow-1689583080528.jpg?v=1689583091637"
+  ],
+  "category": "ACCESSORIES",
+  "subcategory": "Bình nước",
+  "brand": "LAKEN",
+  "slug": "binh-nuoc-the-thao-1l-chong-ro-ri",
+  "stock": 50,
+  "colors": [
+    "Đen",
+    "Xanh dương",
+    "Vàng"
+  ],
+  "sizes": [
+    "500ml",
+    "1L",
+    "1.5L"
+  ],
+  "features": [
+    "Chất liệu PC cao cấp, an toàn",
+    "Nắp vặn chống rò rỉ 100%",
+    "Dễ dàng vệ sinh",
+    "Thiết kế nhỏ gọn"
+  ],
+  "rating": 4.8,
+  "reviewCount": 120,
+  "createdAt": {
+    "$date": "2025-11-01T03:17:59.842Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T03:17:59.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69057be71ff566e3e84b93e3"
+  },
+  "name": "Túi Đeo Chéo Thể Thao Mini",
+  "description": "Túi đeo chéo nhỏ gọn, tiện lợi cho tập gym và chạy bộ",
+  "price": 120000,
+  "image": "https://bizweb.dktcdn.net/100/365/443/products/tui-the-thao-yonex-deo-cheo-mini-bt6-bag-q014-224-0239-6.jpg?v=1757843352393",
+  "images": [
+    "https://bizweb.dktcdn.net/100/365/443/products/tui-the-thao-yonex-deo-cheo-mini-bt6-bag-q014-224-0239-6.jpg?v=1757843352393",
+    "https://bizweb.dktcdn.net/100/365/443/products/tui-the-thao-yonex-deo-cheo-mini-bt6-bag-q014-224-0239-5.jpg?v=1757843353433"
+  ],
+  "category": "ACCESSORIES",
+  "subcategory": "Túi đeo",
+  "brand": "YOLO SPORT",
+  "slug": "tui-deo-cheo-the-thao-mini",
+  "stock": 40,
+  "colors": [
+    "Đỏ",
+    "Xanh"
+  ],
+  "features": [
+    "Chống nước",
+    "Nhiều ngăn tiện lợi",
+    "Dây đeo điều chỉnh"
+  ],
+  "rating": 4.5,
+  "reviewCount": 89,
+  "createdAt": {
+    "$date": "2025-11-01T03:17:59.842Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T03:17:59.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69057be71ff566e3e84b93e4"
+  },
+  "name": "Băng Bảo Vệ Đầu Gối Cao Cấp",
+  "description": "Hỗ trợ và bảo vệ đầu gối khi tập luyện",
+  "price": 175000,
+  "image": "https://shopvnb.com//uploads/san_pham/bang-bao-ve-dau-goi-lining-ahjp036-1-chinh-hang-1.webp",
+  "images": [
+    "https://shopvnb.com//uploads/san_pham/bang-bao-ve-dau-goi-lining-ahjp036-1-chinh-hang-1.webp"
+  ],
+  "category": "ACCESSORIES",
+  "subcategory": "Băng bảo vệ",
+  "slug": "bang-bao-ve-dau-goi-cao-cap",
+  "stock": 25,
+  "colors": [
+    "Đen"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "features": [
+    "Chất liệu co giãn tốt",
+    "Thấm hút mồ hôi",
+    "Hỗ trợ khớp đầu gối"
+  ],
+  "rating": 4.7,
+  "reviewCount": 134,
+  "createdAt": {
+    "$date": "2025-11-01T03:17:59.842Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T03:17:59.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69057be71ff566e3e84b93e5"
+  },
+  "name": "Găng Tay Tập Gym Chống Trượt",
+  "description": "Găng tay chuyên dụng cho tập gym, chống trượt tốt",
+  "price": 85000,
+  "image": "https://dotap.net/wp-content/uploads/2021/10/Gang-tay-choi-the-thao-tap-gym-thoang-khi-chong-truot-26-600x600.jpg",
+  "images": [
+    "https://dotap.net/wp-content/uploads/2021/10/Gang-tay-choi-the-thao-tap-gym-thoang-khi-chong-truot-26-600x600.jpg",
+    "https://dotap.net/wp-content/uploads/2021/10/Gang-tay-choi-the-thao-tap-gym-thoang-khi-chong-truot-25-600x600.jpg"
+  ],
+  "category": "ACCESSORIES",
+  "subcategory": "Găng tay",
+  "brand": "PUMA",
+  "slug": "gang-tay-tap-gym-chong-truot",
+  "stock": 60,
+  "colors": [
+    "Xám",
+    "Hồng"
+  ],
+  "sizes": [
+    "M",
+    "L",
+    "XL"
+  ],
+  "features": [
+    "Chống trượt tốt",
+    "Bảo vệ bàn tay",
+    "Thoáng khí"
+  ],
+  "rating": 4.6,
+  "reviewCount": 98,
+  "createdAt": {
+    "$date": "2025-11-01T03:17:59.842Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T03:17:59.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69061328783a083274ab0d12"
+  },
+  "name": "Tai Nghe Thể Thao Chống Nước Bluetooth 5.3",
+  "description": "Tai nghe không dây chuyên dụng cho thể thao, chống nước IPX7, pin 8 giờ, kết nối Bluetooth 5.3 ổn định.",
+  "price": 890000,
+  "originalPrice": 1200000,
+  "discount": 26,
+  "image": "https://product.hstatic.net/200000567141/product/0__4__c4ea39617dc74b62ba04bbc73b825df5_5d870b568ea44b59b2aaa4c79ceb459f_master.jpg",
+  "images": [
+    "https://product.hstatic.net/200000567141/product/0__4__c4ea39617dc74b62ba04bbc73b825df5_5d870b568ea44b59b2aaa4c79ceb459f_master.jpg",
+    "https://product.hstatic.net/1000152881/product/0__4__a9560a6c31bc4528856bea2ab9d5dcc7.jpg",
+    "https://bizweb.dktcdn.net/100/462/529/products/ccqc-1675153520055.png?v=1675577248637"
+  ],
+  "category": "ACCESSORIES",
+  "subcategory": "Tai nghe",
+  "brand": "JBL",
+  "slug": "tai-nghe-the-thao-chong-nuoc-bluetooth-53",
+  "stock": 30,
+  "colors": [
+    "Đen",
+    "Hồng",
+    "Trắng"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "features": [
+    "Bluetooth 5.3 kết nối ổn định trong phạm vi 10m",
+    "Chống nước IPX7, an tâm tập luyện dưới mưa",
+    "Thời lượng pin 8 giờ sử dụng liên tục",
+    "Thiết kế móc tai chống rơi khi vận động mạnh",
+    "Micro tích hợp để nghe gọi rảnh tay"
+  ],
+  "rating": 4.8,
+  "reviewCount": 243,
+  "createdAt": {
+    "$date": "2025-11-01T14:03:20.196Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T14:03:20.196Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "690619a1783a083274ab0d14"
+  },
+  "name": "Giày Đá Bóng Sân Cỏ Nhân Tạo TF",
+  "description": "Đế đinh dăm TF bám sân, da PU tổng hợp êm ái, trọng lượng nhẹ, hỗ trợ kiểm soát bóng tốt.",
+  "price": 1200000,
+  "originalPrice": 1600000,
+  "discount": 25,
+  "image": "https://product.hstatic.net/1000341630/product/t8-10_pack_shot08984_b6d6721ffb7e484a89deff9ff405ac6e_master.jpg",
+  "images": [
+    "https://product.hstatic.net/1000341630/product/t8-10_pack_shot08984_b6d6721ffb7e484a89deff9ff405ac6e_master.jpg",
+    "https://product.hstatic.net/1000341630/product/layer_01_9d548768908043799992dd741f4fb79b_master.jpg",
+    "https://product.hstatic.net/1000341630/product/pro2web_aff897082191459dbcce32a32af3b61e_master.jpg"
+  ],
+  "category": "FOOTBALL",
+  "subcategory": "Football Shoes",
+  "brand": "Nike",
+  "slug": "giay-da-bong-san-co-nhan-tao-tf",
+  "stock": 60,
+  "colors": [
+    "Đỏ",
+    "Xanh",
+    "Trắng"
+  ],
+  "sizes": [
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44"
+  ],
+  "features": [
+    "Đế TF chuyên sân cỏ nhân tạo",
+    "Da PU tổng hợp êm ái",
+    "Trọng lượng nhẹ",
+    "Kiểm soát bóng tốt",
+    "Ôm chân chắc chắn"
+  ],
+  "rating": 4.7,
+  "reviewCount": 312,
+  "createdAt": {
+    "$date": "2025-11-01T14:30:57.303Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T14:30:57.303Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69061c86783a083274ab0d15"
+  },
+  "name": "Áo Ba Lỗ Tập Gym Tank Top",
+  "description": "Vải thun lạnh, co giãn 4 chiều, khoét nách sâu, form rộng rãi, thoáng mát tối đa khi tập luyện.",
+  "price": 300000,
+  "image": "https://product.hstatic.net/200000588593/product/1sp23t018-ao-tank-top-den-1_addc85b37dfe478988186431f42637d7_master.jpg",
+  "images": [
+    "https://product.hstatic.net/200000588593/product/1sp23t018-ao-tank-top-den-1_addc85b37dfe478988186431f42637d7_master.jpg",
+    "https://product.hstatic.net/200000588593/product/1sp23t018-ao-tank-top-xam-1_5cb73f189763446c85761e0df5cba4fe_master.jpg"
+  ],
+  "category": "GYM_YOGA",
+  "subcategory": "Tops",
+  "brand": "Gymshark",
+  "slug": "ao-ba-lo-tap-gym-tank-top",
+  "stock": 180,
+  "colors": [
+    "Đen",
+    "Xám"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "features": [
+    "Vải thun lạnh thoáng mát",
+    "Co giãn 4 chiều",
+    "Khoét nách sâu",
+    "Form rộng thoải mái",
+    "Phù hợp tập gym"
+  ],
+  "rating": 4.5,
+  "reviewCount": 189,
+  "createdAt": {
+    "$date": "2025-11-01T14:43:18.553Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T14:43:18.553Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69061dae783a083274ab0d16"
+  },
+  "name": "Bộ 3 Đôi Tất Thể Thao Cổ Cao",
+  "description": "Chất liệu 80% cotton pha spandex, dày dặn, thấm hút mồ hôi, hỗ trợ vòm chân, chống trượt.",
+  "price": 250000,
+  "image": "https://contents.mediadecathlon.com/p2804811/k$fbcfe5aa5f3d1b72606abff9cce89e47/g%C3%B3i-3-%C4%91%C3%B4i-t%E1%BA%A5t-th%E1%BB%83-thao-c%E1%BB%95-cao-rs-500-tr%E1%BA%AFng-decathlon-8379842.jpg?f=768x0&format=auto",
+  "images": [
+    "https://contents.mediadecathlon.com/p2804811/k$fbcfe5aa5f3d1b72606abff9cce89e47/g%C3%B3i-3-%C4%91%C3%B4i-t%E1%BA%A5t-th%E1%BB%83-thao-c%E1%BB%95-cao-rs-500-tr%E1%BA%AFng-decathlon-8379842.jpg?f=768x0&format=auto",
+    "https://contents.mediadecathlon.com/p2804825/k$46fecb51ed560df869feb41d988d33dd/set-3-t%E1%BA%A5t-th%E1%BB%83-thao-ng%C6%B0%E1%BB%9Di-l%E1%BB%9Bn-c%E1%BB%95-cao-rs-500-%C4%91en-decathlon-8379841.jpg?f=768x0&format=auto",
+    "https://contents.mediadecathlon.com/p2835632/k$f7a32d74c5f2fe39d68d6b2a5093d5b6/set-3-t%E1%BA%A5t-th%E1%BB%83-thao-ng%C6%B0%E1%BB%9Di-l%E1%BB%9Bn-c%E1%BB%95-cao-rs500-tr%E1%BA%AFng-s%E1%BB%8Dc-decathlon-8755927.jpg?f=768x0&format=auto"
+  ],
+  "category": "ACCESSORIES",
+  "subcategory": "Socks",
+  "brand": "Nike",
+  "slug": "bo-3-doi-tat-the-thao-co-cao",
+  "stock": 300,
+  "colors": [
+    "Trắng",
+    "Đen",
+    "Trắng/Đỏ/Đen"
+  ],
+  "sizes": [
+    "38-42",
+    "42-46"
+  ],
+  "features": [
+    "80% cotton pha spandex",
+    "Dày dặn, bền bỉ",
+    "Thấm hút mồ hôi tốt",
+    "Hỗ trợ vòm chân",
+    "Chống trượt hiệu quả"
+  ],
+  "rating": 4.6,
+  "reviewCount": 234,
+  "createdAt": {
+    "$date": "2025-11-01T14:48:14.873Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T14:48:14.873Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69061f7d783a083274ab0d17"
+  },
+  "name": "Quần Dài Thể Thao Jogger Nỉ",
+  "description": "Chất nỉ da cá co giãn, ống bo, lưng thun có dây rút. Thoải mái khi vận động hoặc mặc hàng ngày.",
+  "price": 600000,
+  "originalPrice": 800000,
+  "discount": 25,
+  "image": "https://product.hstatic.net/1000369857/product/quan_ni_jgn01_den_1_24b6e4b4248444a0ae81210b3ff4183c.jpg",
+  "images": [
+    "https://product.hstatic.net/1000369857/product/quan_ni_jgn01_den_1_24b6e4b4248444a0ae81210b3ff4183c.jpg",
+    "https://product.hstatic.net/1000369857/product/quan_ni_jgn01_xanh_den_1_350831a8041e4fd1983d306f6c7c7a71.jpg",
+    "https://product.hstatic.net/1000369857/product/quan_ni_jgn01_xam_1_f194430090fd428ba64b6387786fb90a.jpg"
+  ],
+  "category": "SPORT_FASHION",
+  "subcategory": "Bottoms",
+  "brand": "Nike",
+  "slug": "quan-dai-the-thao-jogger-ni",
+  "stock": 130,
+  "colors": [
+    "Đen",
+    "Xanh navy",
+    "Xám"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+  ],
+  "features": [
+    "Chất nỉ da cá mềm mại",
+    "Co giãn thoải mái",
+    "Ống bo thời trang",
+    "Lưng thun có dây rút",
+    "3 túi tiện lợi"
+  ],
+  "rating": 4.7,
+  "reviewCount": 412,
+  "createdAt": {
+    "$date": "2025-11-01T14:55:57.008Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T14:55:57.008Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69062037783a083274ab0d18"
+  },
+  "name": "Áo Khoác Gió Thể Thao Cản Nước",
+  "description": "Vải dù mỏng nhẹ, cản gió, trượt nước tốt, có mũ trùm đầu tiện lợi, dễ dàng gấp gọn.",
+  "price": 750000,
+  "originalPrice": 950000,
+  "discount": 21,
+  "image": "https://product.hstatic.net/200000690725/product/ewcw001_54059435065_o_b89195cea7c3454ca99b4fdfbb64d1cf_master.jpg",
+  "images": [
+    "https://product.hstatic.net/200000690725/product/ewcw001_54059435065_o_b89195cea7c3454ca99b4fdfbb64d1cf_master.jpg",
+    "https://cdn.hstatic.net/products/200000690725/_o_web__1__ccfc9e82bcbb4bd58097b472075a6a5c_master.png",
+    "https://product.hstatic.net/200000690725/product/ewcw001_54058980681_o_4edcb4178f4e403897ca2de42da3a52c_master.jpg",
+    "https://cdn.hstatic.net/products/200000690725/54060684889_7af97a526a_c_6f388bdb84a3497ca5128fb6cef78f1d_master.jpg"
+  ],
+  "category": "SPORT_FASHION",
+  "subcategory": "Outerwear",
+  "brand": "Puma",
+  "slug": "ao-khoac-gio-the-thao-can-nuoc",
+  "stock": 95,
+  "colors": [
+    "Đen",
+    "Xám",
+    "Be",
+    "Xám đậm"
+  ],
+  "sizes": [
+    "M",
+    "L",
+    "XL",
+    "2XL"
+  ],
+  "features": [
+    "Vải dù mỏng nhẹ",
+    "Cản gió và nước hiệu quả",
+    "Có mũ trùm đầu",
+    "Gấp gọn tiện lợi",
+    "2 túi bên hông có khóa"
+  ],
+  "rating": 4.8,
+  "reviewCount": 298,
+  "createdAt": {
+    "$date": "2025-11-01T14:59:03.236Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T14:59:03.236Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "690621aa783a083274ab0d19"
+  },
+  "name": "Quần Short Tập Luyện 2 Lớp",
+  "description": "Lớp bên trong là thun bó cơ (compression), lớp ngoài vải mỏng nhẹ. Có túi zip đựng điện thoại.",
+  "price": 520000,
+  "originalPrice": 700000,
+  "discount": 26,
+  "image": "https://gymfashion.vn/wp-content/uploads/2023/09/BB616-4-800x800.jpg",
+  "images": [
+    "https://gymfashion.vn/wp-content/uploads/2023/09/BB616-4-800x800.jpg",
+    "https://gymfashion.vn/wp-content/uploads/2023/09/BB617-1-800x800.jpg",
+    "https://gymfashion.vn/wp-content/uploads/2023/09/BB618-2-800x800.jpg"
+  ],
+  "category": "SPORT_FASHION",
+  "subcategory": "Bottoms",
+  "brand": "Adidas",
+  "slug": "quan-short-tap-luyen-2-lop",
+  "stock": 150,
+  "colors": [
+    "Trắng",
+    "Xanh navy",
+    "Xám đậm"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+  ],
+  "features": [
+    "Lớp trong thun bó cơ",
+    "Lớp ngoài vải mỏng nhẹ",
+    "Túi zip đựng điện thoại",
+    "Thấm hút mồ hôi tốt",
+    "Thoải mái vận động"
+  ],
+  "rating": 4.6,
+  "reviewCount": 267,
+  "createdAt": {
+    "$date": "2025-11-01T15:05:14.089Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T15:05:14.089Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69062292783a083274ab0d1a"
+  },
+  "name": "Áo Thun Thể Thao Pro Dry",
+  "description": "Chất liệu 100% polyester, công nghệ Dri-FIT thấm hút mồ hôi, giữ cơ thể khô thoáng.",
+  "price": 450000,
+  "originalPrice": 600000,
+  "discount": 25,
+  "image": "https://n7media.coolmate.me/uploads/December2024/ao-polo-the-thao-pro-active-1595-thoang-khi-ex-dry-phoi-mau_(7).jpg",
+  "images": [
+    "https://n7media.coolmate.me/uploads/December2024/ao-polo-the-thao-pro-active-1595-thoang-khi-ex-dry-phoi-mau_(7).jpg",
+    "https://n7media.coolmate.me/uploads/December2024/ao-polo-the-thao-pro-active-1595-thoang-khi-ex-dry-phoi-mau_(8).jpg?aio=w-1100"
+  ],
+  "category": "SPORT_FASHION",
+  "subcategory": "Tops",
+  "brand": "Nike",
+  "slug": "ao-thun-the-thao-pro-dry",
+  "stock": 200,
+  "colors": [
+    "Đen",
+    "Trắng"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+  ],
+  "features": [
+    "100% polyester cao cấp",
+    "Công nghệ Dri-FIT thấm hút",
+    "Giữ cơ thể khô thoáng",
+    "Form body đẹp",
+    "Chống tia UV"
+  ],
+  "rating": 4.7,
+  "reviewCount": 345,
+  "createdAt": {
+    "$date": "2025-11-01T15:09:06.286Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T15:09:06.286Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69062342783a083274ab0d1b"
+  },
+  "name": "Giày Tennis Asics Court Speed",
+  "description": "Công nghệ GEL giảm chấn, đế ngoài bằng cao su AHAR+ siêu bền, chuyên dụng cho sân cứng.",
+  "price": 2700000,
+  "originalPrice": 3500000,
+  "discount": 23,
+  "image": "https://hidosport.vn/wp-content/uploads/2021/07/Court-Speed-FF-WhiteMako1.jpg",
+  "images": [
+    "https://hidosport.vn/wp-content/uploads/2021/07/Court-Speed-FF-WhiteMako1.jpg",
+    "https://cdn.shopvnb.com/uploads/gallery/giay-tennis-asics-speed-ff2-xanh-duong-3.webp",
+    "https://bizweb.dktcdn.net/thumb/1024x1024/100/347/092/products/giay-tennis-asics-solution-speed-ff-3-1042a250-400-1.jpg"
+  ],
+  "category": "TENNIS",
+  "subcategory": "Tennis Shoes",
+  "brand": "Asics",
+  "slug": "giay-tennis-asics-court-speed",
+  "stock": 30,
+  "colors": [
+    "Trắng",
+    "Xanh dương",
+    "Xanh nhạt"
+  ],
+  "sizes": [
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44"
+  ],
+  "features": [
+    "Công nghệ GEL giảm chấn",
+    "Đế AHAR+ siêu bền",
+    "Chuyên dụng sân cứng",
+    "Ổn định chuyển động",
+    "Thoáng khí tốt"
+  ],
+  "rating": 4.8,
+  "reviewCount": 189,
+  "createdAt": {
+    "$date": "2025-11-01T15:12:02.799Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T15:12:02.799Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69062448783a083274ab0d1c"
+  },
+  "name": "Giày Bóng Rổ Cổ Cao Air Jordan",
+  "description": "Thiết kế cổ cao bảo vệ mắt cá chân, đệm khí Air ở gót, đế ngoài xương cá tăng độ bám sân.",
+  "price": 3500000,
+  "originalPrice": 4500000,
+  "discount": 22,
+  "image": "https://cdn.vuahanghieu.com/unsafe/0x900/left/top/smart/filters:quality(90)/https://admin.vuahanghieu.com/upload/product/2024/01/giay-bong-ro-nike-air-jordan-one-take-4-purple-canyon-gold-do7192-100-phoi-mau-65b37e4e55755-26012024164134.jpg",
+  "images": [
+    "https://cdn.vuahanghieu.com/unsafe/0x900/left/top/smart/filters:quality(90)/https://admin.vuahanghieu.com/upload/product/2024/01/giay-bong-ro-nike-air-jordan-one-take-4-purple-canyon-gold-do7192-100-phoi-mau-65b37e4e55755-26012024164134.jpg"
+  ],
+  "category": "BASKETBALL",
+  "subcategory": "Basketball Shoes",
+  "brand": "Nike",
+  "slug": "giay-bong-ro-co-cao-air-jordan",
+  "stock": 20,
+  "colors": [
+    "Trắng/Xanh/Vàng"
+  ],
+  "sizes": [
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45"
+  ],
+  "features": [
+    "Thiết kế cổ cao bảo vệ mắt cá",
+    "Đệm khí Air ở gót",
+    "Đế xương cá tăng độ bám",
+    "Da cao cấp bền bỉ",
+    "Phù hợp thi đấu chuyên nghiệp"
+  ],
+  "rating": 4.9,
+  "reviewCount": 567,
+  "createdAt": {
+    "$date": "2025-11-01T15:16:24.403Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T15:16:24.403Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69062583783a083274ab0d1d"
+  },
+  "name": "Giày Chạy Bộ Nam UltraBoost",
+  "description": "Công nghệ đệm Boost êm ái, hoàn trả năng lượng. Thân giày dệt Primeknit thoáng khí, ôm chân.",
+  "price": 4200000,
+  "originalPrice": 5500000,
+  "discount": 24,
+  "image": "https://supersports.com.vn/cdn/shop/files/IF1482-1_1200x1200.jpg?v=1727859647",
+  "images": [
+    "https://supersports.com.vn/cdn/shop/files/IF1482-1_1200x1200.jpg?v=1727859647",
+    "https://supersports.com.vn/cdn/shop/files/ID8810-1.jpg?v=1721811552&width=1000",
+    "https://supersports.com.vn/cdn/shop/files/IF1484-1.jpg?v=1727859647&width=1000"
+  ],
+  "category": "RUNNING",
+  "subcategory": "Running Shoes",
+  "brand": "Adidas",
+  "slug": "giay-chay-bo-nam-ultraboost",
+  "stock": 35,
+  "colors": [
+    "Xanh dương",
+    "Trắng",
+    "Xanh Mint"
+  ],
+  "sizes": [
+    "40",
+    "41",
+    "42",
+    "43",
+    "44"
+  ],
+  "features": [
+    "Công nghệ đệm Boost hoàn trả năng lượng",
+    "Thân giày Primeknit thoáng khí",
+    "Ôm chân tự nhiên",
+    "Đế Continental grip tốt",
+    "Phù hợp chạy đường dài"
+  ],
+  "rating": 4.9,
+  "reviewCount": 423,
+  "createdAt": {
+    "$date": "2025-11-01T15:21:39.116Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T15:21:39.116Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69062642783a083274ab0d1e"
+  },
+  "name": "Mũ Bơi Silicone Chống Nước",
+  "description": "Chất liệu silicone cao cấp, co giãn tốt, ôm khít đầu, chống thấm nước, bảo vệ tóc và da đầu.",
+  "price": 150000,
+  "image": "https://bizweb.dktcdn.net/100/348/096/products/95k-wave-tron-2-1687492203458.jpg?v=1687492333843",
+  "images": [
+    "https://bizweb.dktcdn.net/100/348/096/products/95k-wave-tron-2-1687492203458.jpg?v=1687492333843",
+    "https://kinhboi.com/wp-content/themes/yootheme/cache/08/O1CN01TN9XOv1OUlXDC3sVO_980041709-0-cib-08474580.jpeg",
+    "https://kinhboi.com/wp-content/themes/yootheme/cache/18/O1CN019OiKQB1OUlXASERIf_980041709-0-cib-18c617b6.jpeg",
+    "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lvcv2143l2lga4"
+  ],
+  "category": "SWIMMING",
+  "subcategory": "Caps",
+  "brand": "Arena",
+  "slug": "mu-boi-silicone-chong-nuoc",
+  "stock": 180,
+  "colors": [
+    "Xanh dương",
+    "Đỏ",
+    "Xanh nhạt",
+    "Trắng"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "features": [
+    "Silicone cao cấp mềm mại",
+    "Co giãn tốt, ôm khít",
+    "Chống thấm nước 100%",
+    "Bảo vệ tóc khỏi clo",
+    "Dễ đội và tháo"
+  ],
+  "rating": 4.5,
+  "reviewCount": 145,
+  "createdAt": {
+    "$date": "2025-11-01T15:24:50.483Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T15:24:50.483Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69062849783a083274ab0d1f"
+  },
+  "name": "Bộ 5 Dây Đàn Hồi Kháng Lực",
+  "description": "Chất liệu TPE cao cấp, 5 mức kháng lực từ nhẹ đến nặng, hỗ trợ tập gym, yoga, vật lý trị liệu.",
+  "price": 250000,
+  "originalPrice": 350000,
+  "discount": 29,
+  "image": "https://evosport.vn/wp-content/uploads/2024/03/Day-Khang-Luc-Gia-Re-evo02dklgr020-9.jpg",
+  "images": [
+    "https://evosport.vn/wp-content/uploads/2024/03/Day-Khang-Luc-Gia-Re-evo02dklgr020-9.jpg"
+  ],
+  "category": "GYM_YOGA",
+  "subcategory": "Resistance Bands",
+  "brand": "TRX",
+  "slug": "bo-5-day-dan-hoi-khang-luc",
+  "stock": 140,
+  "colors": [
+    "Multi Color"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "features": [
+    "Chất liệu TPE cao cấp",
+    "5 mức kháng lực khác nhau",
+    "Phù hợp gym, yoga, vật lý trị liệu",
+    "Bền bỉ, không gây dị ứng",
+    "Kèm túi đựng tiện lợi"
+  ],
+  "rating": 4.6,
+  "reviewCount": 201,
+  "createdAt": {
+    "$date": "2025-11-01T15:33:28.991Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T15:33:28.991Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "690628c9783a083274ab0d20"
+  },
+  "name": "Túi Trống Thể Thao Chuyên Dụng",
+  "description": "Vải polyester chống thấm nước, dung tích lớn, có ngăn đựng giày và ngăn đồ ướt riêng biệt.",
+  "price": 680000,
+  "originalPrice": 850000,
+  "discount": 20,
+  "image": "https://www.thethaodaiviet.vn/images/201807/goods_img/tui-trong-the-thao-nike-g11211532655616056.jpg?v=1.0.0",
+  "images": [
+    "https://www.thethaodaiviet.vn/images/201807/goods_img/tui-trong-the-thao-nike-g11211532655616056.jpg?v=1.0.0",
+    "https://www.thethaodaiviet.vn/images/201705/source_img/tui-trong-the-thao-nike-p11211495061611035.jpg?v=1.0.0"
+  ],
+  "category": "ACCESSORIES",
+  "subcategory": "Bags",
+  "brand": "Nike",
+  "slug": "tui-trong-the-thao-chuyen-dung",
+  "stock": 60,
+  "colors": [
+    "Đen",
+    "Xanh navy"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "features": [
+    "Vải polyester chống thấm",
+    "Dung tích 45L",
+    "Ngăn đựng giày riêng",
+    "Ngăn đồ ướt chống mùi",
+    "Quai đeo chắc chắn"
+  ],
+  "rating": 4.7,
+  "reviewCount": 178,
+  "createdAt": {
+    "$date": "2025-11-01T15:35:37.444Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T15:35:37.444Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69062a05783a083274ab0d21"
+  },
+  "name": "Bóng Đá Tiêu Chuẩn Số 5",
+  "description": "Chất liệu da PU, may chắc chắn, độ nảy tốt, đạt tiêu chuẩn thi đấu, dùng cho sân cỏ tự nhiên.",
+  "price": 550000,
+  "originalPrice": 700000,
+  "discount": 21,
+  "image": "https://product.hstatic.net/1000288768/product/0207d44f3ac5c69b9fd4_ac22aa8f6dbf430a9a3e5049a27b765c_master.jpg",
+  "images": [
+    "https://product.hstatic.net/1000288768/product/0207d44f3ac5c69b9fd4_ac22aa8f6dbf430a9a3e5049a27b765c_master.jpg"
+  ],
+  "category": "FOOTBALL",
+  "subcategory": "Balls",
+  "brand": "Molten",
+  "slug": "bong-da-tieu-chuan-so-5",
+  "stock": 75,
+  "colors": [
+    "Trắng/Xanh"
+  ],
+  "sizes": [
+    "Size 5"
+  ],
+  "features": [
+    "Chất liệu da PU cao cấp",
+    "May chắc chắn 32 múi",
+    "Độ nảy chuẩn thi đấu",
+    "Ruột butyl giữ hơi tốt",
+    "Dùng cho sân cỏ tự nhiên"
+  ],
+  "rating": 4.8,
+  "reviewCount": 312,
+  "createdAt": {
+    "$date": "2025-11-01T15:40:52.994Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T15:40:52.994Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69062b1f783a083274ab0d22"
+  },
+  "name": "Đồng Hồ Thông Minh Theo Dõi Sức Khoẻ",
+  "description": "Đo nhịp tim, đếm bước chân, theo dõi giấc ngủ và hỗ trợ nhiều chế độ luyện tập thể thao.",
+  "price": 2800000,
+  "originalPrice": 3500000,
+  "discount": 20,
+  "image": "https://antien.vn/files/products/photos/2025/05/15/dong-hanh-cung-tre-toi-truong-ct22.png",
+  "images": [
+    "https://antien.vn/files/products/photos/2025/05/15/dong-hanh-cung-tre-toi-truong-ct22.png",
+    "https://antien.vn/files/products/photos/2025/05/20/dong-ho-cho-be-ct22.png",
+    "https://antien.vn/files/products/photos/2025/05/15/Dong-ho-dinh-vi-thong-minh-CT22.png"
+  ],
+  "category": "ACCESSORIES",
+  "subcategory": "Sport Tech",
+  "brand": "Xiaomi",
+  "slug": "dong-ho-thong-minh-theo-doi-suc-khoe",
+  "stock": 50,
+  "colors": [
+    "Đen",
+    "Xanh",
+    "Hồng"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "features": [
+    "Đo nhịp tim 24/7 chính xác",
+    "Theo dõi giấc ngủ chi tiết",
+    "Hỗ trợ 100+ chế độ thể thao",
+    "Chống nước IP68",
+    "Pin 14 ngày"
+  ],
+  "rating": 4.8,
+  "reviewCount": 245,
+  "createdAt": {
+    "$date": "2025-11-01T15:45:35.285Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T15:45:35.285Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69062b1f783a083274ab0d23"
+  },
+  "name": "Thảm Tập Yoga TPE 2 Lớp 6mm",
+  "description": "Chất liệu TPE cao cấp, chống trơn trượt tuyệt đối, đàn hồi tốt, dày 6mm, kèm túi đựng.",
+  "price": 450000,
+  "originalPrice": 600000,
+  "discount": 25,
+  "image": "https://meta.vn/Data/image/2020/12/09/tham-tap-yoga-tpe-sunny-2-lop-6mm-dinh-tuyen-2.jpg",
+  "images": [
+    "https://meta.vn/Data/image/2020/12/09/tham-tap-yoga-tpe-sunny-2-lop-6mm-dinh-tuyen-2.jpg",
+    "https://meta.vn/Data/image/2020/12/09/tham-tap-yoga-tpe-sunny-2-lop-6mm-dinh-tuyen-3.jpg",
+    "https://meta.vn/Data/image/2020/12/09/tham-tap-yoga-tpe-sunny-2-lop-6mm-dinh-tuyen-5.jpg",
+    "https://meta.vn/Data/image/2020/12/09/tham-tap-yoga-tpe-sunny-2-lop-6mm-dinh-tuyen-6.jpg"
+  ],
+  "category": "GYM_YOGA",
+  "subcategory": "Yoga Mats",
+  "brand": "Lululemon",
+  "slug": "tham-tap-yoga-tpe-6mm",
+  "stock": 80,
+  "colors": [
+    "Đỏ",
+    "Xanh lá",
+    "Xanh dương",
+    "Cam"
+  ],
+  "sizes": [
+    "173x61x6mm"
+  ],
+  "features": [
+    "Chất liệu TPE thân thiện môi trường",
+    "Chống trơn trượt 2 mặt",
+    "Đàn hồi tốt, bảo vệ khớp",
+    "Dày 6mm êm ái",
+    "Kèm túi đựng và dây buộc"
+  ],
+  "rating": 4.9,
+  "reviewCount": 189,
+  "createdAt": {
+    "$date": "2025-11-01T15:45:35.285Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T15:45:35.285Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69062b1f783a083274ab0d24"
+  },
+  "name": "Bình Lắc Shaker Thể Thao 700ml",
+  "description": "Nhựa PP/BPA-free an toàn, có bi lắc lò xo bằng inox 304, dung tích 700ml, không rò rỉ.",
+  "price": {
+    "$numberLong": "180000"
+  },
+  "originalPrice": {
+    "$numberLong": "250000"
+  },
+  "discount": 28,
+  "image": "https://bizweb.dktcdn.net/thumb/large/100/392/302/products/binh-lac-1-ngan.png?v=1711022562363",
+  "images": [
+    "https://bizweb.dktcdn.net/thumb/large/100/392/302/products/binh-lac-1-ngan.png?v=1711022562363",
+    "https://bizweb.dktcdn.net/thumb/large/100/392/302/products/scitec-shaker-07.png?v=1711022561337",
+    "https://bizweb.dktcdn.net/thumb/large/100/392/302/products/scitec-shaker-08.png?v=1711022562363"
+  ],
+  "category": "GYM_YOGA",
+  "subcategory": "Accessories",
+  "brand": "BlenderBottle",
+  "slug": "binh-lac-shaker-700ml",
+  "stock": 200,
+  "colors": [
+    "Xanh dương",
+    "Đỏ",
+    "Dạ quang"
+  ],
+  "sizes": [
+    "700ml"
+  ],
+  "features": [
+    "Nhựa PP không chứa BPA",
+    "Bi lắc inox 304 cao cấp",
+    "Nắp đậy kín 100%",
+    "Dung tích 700ml",
+    "Dễ vệ sinh"
+  ],
+  "rating": 4.6,
+  "reviewCount": 167,
+  "createdAt": {
+    "$date": "2025-11-01T15:45:35.285Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-05T13:53:55.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69062b1f783a083274ab0d25"
+  },
+  "name": "Dây Nhảy Tốc Độ Lõi Thép",
+  "description": "Tay cầm bọc xốp êm ái, dây lõi thép bọc nhựa PVC siêu bền, vòng bi xoay 360 độ mượt mà.",
+  "price": 220000,
+  "originalPrice": 300000,
+  "discount": 27,
+  "image": "https://tatoshopvn.com/storage/tatoshopvncom/8180/reb6kcgu.jpg",
+  "images": [
+    "https://tatoshopvn.com/storage/tatoshopvncom/8180/reb6kcgu.jpg",
+    "https://tatoshopvn.com/storage/tatoshopvncom/8181/ssjfrstn.jpg",
+    "https://tatoshopvn.com/storage/tatoshopvncom/8183/qqe2cfr8.jpg",
+    "https://tatoshopvn.com/storage/tatoshopvncom/8182/khmgw8qb.jpg"
+  ],
+  "category": "GYM_YOGA",
+  "subcategory": "Jump Ropes",
+  "brand": "Decathlon",
+  "slug": "day-nhay-toc-do-loi-thep",
+  "stock": 150,
+  "colors": [
+    "Đen",
+    "Đỏ",
+    "Xanh",
+    "Trắng"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "features": [
+    "Lõi thép bọc PVC siêu bền",
+    "Vòng bi xoay 360 độ",
+    "Tay cầm bọc xốp chống trượt",
+    "Điều chỉnh độ dài dễ dàng",
+    "Phù hợp CrossFit, Boxing"
+  ],
+  "rating": 4.7,
+  "reviewCount": 134,
+  "createdAt": {
+    "$date": "2025-11-01T15:45:35.285Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T15:45:35.285Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69062b1f783a083274ab0d26"
+  },
+  "name": "Vợt Tennis Wilson Pro Staff",
+  "description": "Khung vợt carbon cao cấp, trợ lực tốt, phù hợp cho người chơi có kinh nghiệm, tăng độ chính xác.",
+  "price": 3100000,
+  "originalPrice": 4000000,
+  "discount": 23,
+  "image": "https://cdn.shopvnb.com/uploads/gallery/vot-tennis-wilson-pro-staff-team-v14-frm-2-280gr-chinh-hang-wr136011u2_1694641903.webp",
+  "images": [
+    "https://cdn.shopvnb.com/uploads/gallery/vot-tennis-wilson-pro-staff-team-v14-frm-2-280gr-chinh-hang-wr136011u2_1694641903.webp"
+  ],
+  "category": "TENNIS",
+  "subcategory": "Rackets",
+  "brand": "Wilson",
+  "slug": "vot-tennis-wilson-pro-staff",
+  "stock": 25,
+  "colors": [
+    "Đen/Đỏ"
+  ],
+  "sizes": [
+    "27 inch"
+  ],
+  "features": [
+    "Khung carbon cao cấp",
+    "Trợ lực tốt",
+    "Tăng độ chính xác",
+    "Phù hợp người chơi có kinh nghiệm",
+    "Trọng lượng cân bằng"
+  ],
+  "rating": 4.9,
+  "reviewCount": 89,
+  "createdAt": {
+    "$date": "2025-11-01T15:45:35.285Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T15:45:35.285Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69062b1f783a083274ab0d27"
+  },
+  "name": "Vợt Cầu Lông Yonex Nanoflare",
+  "description": "Công nghệ Nanomesh, vợt nhẹ, linh hoạt, khung vợt khí động học, tăng tốc độ vung vợt.",
+  "price": 1950000,
+  "originalPrice": 2500000,
+  "discount": 22,
+  "image": "https://shopvnb.com//uploads/san_pham/vot-cau-long-yonex-nanoflare-700-do-2.webp",
+  "images": [
+    "https://shopvnb.com//uploads/san_pham/vot-cau-long-yonex-nanoflare-700-do-2.webp"
+  ],
+  "category": "BADMINTON",
+  "subcategory": "Rackets",
+  "brand": "Yonex",
+  "slug": "vot-cau-long-yonex-nanoflare",
+  "stock": 40,
+  "colors": [
+    "Đỏ/Đen"
+  ],
+  "sizes": [
+    "4U"
+  ],
+  "features": [
+    "Công nghệ Nanomesh độc quyền",
+    "Vợt siêu nhẹ, linh hoạt",
+    "Khung khí động học",
+    "Tăng tốc độ vung vợt",
+    "Phù hợp tấn công nhanh"
+  ],
+  "rating": 4.8,
+  "reviewCount": 156,
+  "createdAt": {
+    "$date": "2025-11-01T15:45:35.285Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-01T15:45:35.285Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69062b1f783a083274ab0d28"
+  },
+  "name": "Kính Bơi Chống Tia UV và Sương Mù",
+  "description": "Tròng kính polycarbonat, chống sương mù, chống 100% tia UV, đệm silicon êm ái, không hằn mắt.",
+  "price": {
+    "$numberLong": "320000"
+  },
+  "originalPrice": {
+    "$numberLong": "450000"
+  },
+  "discount": 29,
+  "image": "https://pos.nvncdn.com/822bfa-13829/ps/20230508_KWTBrK0t83.jpeg?v=1683510278",
+  "images": [
+    "https://pos.nvncdn.com/822bfa-13829/ps/20230508_KWTBrK0t83.jpeg?v=1683510278",
+    "https://pos.nvncdn.com/822bfa-13829/ps/20230508_n8vm6fO9cE.jpeg?v=1683510287",
+    "https://pos.nvncdn.com/822bfa-13829/ps/20230508_tQ8bAm1f7Z.jpeg?v=1683510210"
+  ],
+  "category": "SWIMMING",
+  "subcategory": "Goggles",
+  "brand": "Speedo",
+  "slug": "kinh-boi-chong-tia-uv-chong-suong",
+  "stock": 80,
+  "colors": [
+    "Xanh dương",
+    "Trắng",
+    "Đen"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "features": [
+    "Tròng polycarbonat chống trầy",
+    "Chống sương mù hiệu quả",
+    "Chống 100% tia UV",
+    "Đệm silicon mềm mại",
+    "Không gây hằn mắt"
+  ],
+  "rating": 4.7,
+  "reviewCount": 234,
+  "createdAt": {
+    "$date": "2025-11-01T15:45:35.285Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-06T01:06:35.806Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "690d4192abda0ff31cf9230f"
+  },
+  "name": "Đồ đá bóng ",
+  "description": "Chất lượng vải cotton mềm mại, thoáng mát",
+  "price": {
+    "$numberLong": "150000"
+  },
+  "originalPrice": {
+    "$numberLong": "180000"
+  },
+  "discount": 10,
+  "image": "https://bizweb.dktcdn.net/100/363/770/products/07064ab8b55e4225b6dcfa6a72a003c8tplv-o3syd03w52-origin-jpeg-jpeg-1696840470045.jpg?v=1715686377510",
+  "category": "FOOTBALL",
+  "subcategory": "",
+  "slug": "do-da-bong",
+  "stock": 40,
+  "createdAt": {
+    "$date": "2025-11-07T00:47:14.231Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-02T17:42:13.360Z"
+  },
+  "brand": "",
+  "colors": null,
+  "features": null,
+  "images": null,
+  "sizes": null
+},
+{
+  "_id": {
+    "$oid": "691ec2b5bb3483ef21fcbf13"
+  },
+  "name": "Phao bơi trẻ em ",
+  "description": "",
+  "price": {
+    "$numberLong": "180000"
+  },
+  "originalPrice": {
+    "$numberLong": "200000"
+  },
+  "discount": 20,
+  "image": "https://img.websosanh.vn/v10/users/review/images/eglv9c9bhfaq7/dung-cu-boi-5.jpg?compress=85",
+  "category": "SWIMMING",
+  "subcategory": "",
+  "slug": "phao-boi-tre-em",
+  "stock": 35,
+  "rating": 4.8,
+  "reviewCount": 48,
+  "createdAt": {
+    "$date": "2025-11-20T07:26:45.273Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-20T07:26:45.273Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "692f0d22da620669e0642bcf"
+  },
+  "name": "Quả bóng chuyền",
+  "description": "",
+  "price": {
+    "$numberLong": "350000"
+  },
+  "originalPrice": {
+    "$numberLong": "450000"
+  },
+  "discount": 25,
+  "image": "https://sportraffic.com/wp-content/uploads/2019/05/Mikasa-V200W-Indoor-Ball.jpg",
+  "category": "VOLLEYBALL",
+  "subcategory": "",
+  "slug": "qua-bong-chuyen",
+  "stock": 60,
+  "rating": 4.5,
+  "reviewCount": 68,
+  "createdAt": {
+    "$date": "2025-12-02T16:00:34.740Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-02T16:00:34.740Z"
+  }
+}]

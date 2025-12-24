@@ -1,0 +1,40 @@
+[{
+  "_id": {
+    "$oid": "692bb65ebcca32dd00df2301"
+  },
+  "userId": "690785f2684ef3b3498b8643",
+  "items": [
+    {
+      "productId": "69062b1f783a083274ab0d23",
+      "qty": 5,
+      "selectedColor": "Xanh lá",
+      "selectedSize": "173x61x6mm",
+      "price": 450000,
+      "name": "Thảm Tập Yoga TPE 2 Lớp 6mm",
+      "image": "https://meta.vn/Data/image/2020/12/09/tham-tap-yoga-tpe-sunny-2-lop-6mm-dinh-tuyen-2.jpg"
+    }
+  ],
+  "updatedAt": {
+    "$date": "2025-11-30T03:13:34.222Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "692d45f1d5cacf114b813849"
+  },
+  "userId": "690785b9684ef3b3498b8641",
+  "items": [
+    {
+      "productId": "69062b1f783a083274ab0d25",
+      "qty": 3,
+      "selectedColor": "Đỏ",
+      "selectedSize": "One Size",
+      "price": 220000,
+      "name": "Dây Nhảy Tốc Độ Lõi Thép",
+      "image": "https://tatoshopvn.com/storage/tatoshopvncom/8180/reb6kcgu.jpg"
+    }
+  ],
+  "updatedAt": {
+    "$date": "2025-12-01T07:38:25.684Z"
+  }
+}]

@@ -1,0 +1,386 @@
+[{
+  "_id": {
+    "$oid": "690a1bbea3096e4ef3fdf45b"
+  },
+  "userId": "67...",
+  "customerName": "Nguyễn Văn A",
+  "customerEmail": "nguyenvana@email.com",
+  "customerPhone": "0123456789",
+  "items": [
+    {
+      "productId": "6906...",
+      "name": "Vợt Tennis Wilson Pro",
+      "price": 3100000,
+      "qty": 1,
+      "image": ""
+    }
+  ],
+  "total": 3100000,
+  "status": "Đã giao",
+  "paymentMethod": "COD",
+  "address": "123 ABC, Q1, TPHCM",
+  "createdAt": {
+    "$date": "2024-11-04T10:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "690a1bbea3096e4ef3fdf45c"
+  },
+  "userId": "67...",
+  "customerName": "Trần Thị B",
+  "customerEmail": "tranthib@email.com",
+  "customerPhone": "0987654321",
+  "items": [
+    {
+      "productId": "6906...",
+      "name": "Thảm Yoga TPE",
+      "price": 220000,
+      "qty": 2,
+      "image": ""
+    }
+  ],
+  "total": 440000,
+  "status": "Đang giao",
+  "paymentMethod": "Banking",
+  "address": "456 XYZ, Q3, TPHCM",
+  "createdAt": {
+    "$date": "2024-11-04T09:15:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "690cc69b4f595d20fecb6028"
+  },
+  "userId": "690785f2684ef3b3498b8643",
+  "customerName": "Nguyễn Bùi Minh Hiếu",
+  "customerEmail": "buihieu11012004@gmail.com",
+  "customerPhone": "0567197354",
+  "address": "Long Khánh, Đồng Nai",
+  "note": "7h trở đi",
+  "items": [
+    {
+      "productId": "69062b1f783a083274ab0d24",
+      "name": "Bình Lắc Shaker Thể Thao 700ml",
+      "price": 180000,
+      "qty": 5,
+      "image": "https://bizweb.dktcdn.net/thumb/large/100/392/302/products/binh-lac-1-ngan.png?v=1711022562363",
+      "selectedColor": "Đỏ",
+      "selectedSize": "700ml"
+    },
+    {
+      "productId": "69062b1f783a083274ab0d25",
+      "name": "Dây Nhảy Tốc Độ Lõi Thép",
+      "price": 220000,
+      "qty": 2,
+      "image": "https://tatoshopvn.com/storage/tatoshopvncom/8180/reb6kcgu.jpg",
+      "selectedColor": "Xanh",
+      "selectedSize": "One Size"
+    }
+  ],
+  "total": 1340000,
+  "status": "Đã hủy",
+  "paymentMethod": "COD",
+  "createdAt": {
+    "$date": "2025-11-06T16:02:35.654Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-01T10:13:52.648Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "690cfd3aabda0ff31cf9230e"
+  },
+  "userId": "690785b9684ef3b3498b8641",
+  "customerName": "Nguyễn Quốc Bảo",
+  "customerEmail": "quocbao004@gmail.com",
+  "customerPhone": "0902223209",
+  "address": "thạnh lộc , quận 12",
+  "note": "né chủ nhật",
+  "items": [
+    {
+      "productId": "69062b1f783a083274ab0d27",
+      "name": "Vợt Cầu Lông Yonex Nanoflare",
+      "price": 1950000,
+      "qty": 4,
+      "image": "https://shopvnb.com//uploads/san_pham/vot-cau-long-yonex-nanoflare-700-do-2.webp",
+      "selectedColor": "Đỏ/Đen",
+      "selectedSize": "4U"
+    },
+    {
+      "productId": "690628c9783a083274ab0d20",
+      "name": "Túi Trống Thể Thao Chuyên Dụng",
+      "price": 680000,
+      "qty": 6,
+      "image": "https://www.thethaodaiviet.vn/images/201807/goods_img/tui-trong-the-thao-nike-g11211532655616056.jpg?v=1.0.0",
+      "selectedColor": "Xanh navy",
+      "selectedSize": "One Size"
+    },
+    {
+      "productId": "69062b1f783a083274ab0d23",
+      "name": "Thảm Tập Yoga TPE 2 Lớp 6mm",
+      "price": 450000,
+      "qty": 3,
+      "image": "https://meta.vn/Data/image/2020/12/09/tham-tap-yoga-tpe-sunny-2-lop-6mm-dinh-tuyen-2.jpg",
+      "selectedColor": "Xanh dương",
+      "selectedSize": "173x61x6mm"
+    }
+  ],
+  "total": 13230000,
+  "status": "Đã xác nhận",
+  "paymentMethod": "Banking",
+  "createdAt": {
+    "$date": "2025-11-06T19:55:38.657Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-01T10:05:21.279Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6914883b6b29c308a9822840"
+  },
+  "userId": "690785f2684ef3b3498b8643",
+  "customerName": "Nguyễn Bùi Minh Hiếu",
+  "customerEmail": "buihieu11012004@gamil.com",
+  "customerPhone": "0567197354",
+  "address": "Long Khánh, Đồng Nai",
+  "note": "alone",
+  "items": [
+    {
+      "productId": "69062b1f783a083274ab0d25",
+      "name": "Dây Nhảy Tốc Độ Lõi Thép",
+      "price": 220000,
+      "qty": 1,
+      "image": "https://tatoshopvn.com/storage/tatoshopvncom/8180/reb6kcgu.jpg",
+      "selectedColor": "Đen",
+      "selectedSize": "One Size"
+    },
+    {
+      "productId": "69062b1f783a083274ab0d24",
+      "name": "Bình Lắc Shaker Thể Thao 700ml",
+      "price": 180000,
+      "qty": 1,
+      "image": "https://bizweb.dktcdn.net/thumb/large/100/392/302/products/binh-lac-1-ngan.png?v=1711022562363",
+      "selectedColor": "Xanh dương",
+      "selectedSize": "700ml"
+    }
+  ],
+  "total": 430000,
+  "status": "Đã giao",
+  "paymentMethod": "COD",
+  "createdAt": {
+    "$date": "2025-11-12T13:14:35.061Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-12T14:03:38.675Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "691492758108aad54aefb1db"
+  },
+  "userId": "690785b9684ef3b3498b8641",
+  "customerName": "Nguyễn Bùi Minh Hiếu",
+  "customerEmail": "buihieu11012004@gamil.com",
+  "customerPhone": "0567197354",
+  "address": "Long Khánh, Đồng Nai",
+  "note": "ádadaddd",
+  "items": [
+    {
+      "productId": "69062b1f783a083274ab0d27",
+      "name": "Vợt Cầu Lông Yonex Nanoflare",
+      "price": 1950000,
+      "qty": 1,
+      "image": "https://shopvnb.com//uploads/san_pham/vot-cau-long-yonex-nanoflare-700-do-2.webp",
+      "selectedColor": "Đỏ/Đen",
+      "selectedSize": "4U"
+    }
+  ],
+  "total": 1950000,
+  "status": "Đã hủy",
+  "paymentMethod": "COD",
+  "createdAt": {
+    "$date": "2025-11-12T13:58:13.060Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-01T14:43:33.071Z"
+  },
+  "cancelReason": "Tôi tìm thấy giá rẻ hơn ở chỗ khác",
+  "cancelledAt": {
+    "$date": "2025-12-01T14:43:33.071Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6914938f8108aad54aefb1dc"
+  },
+  "userId": "69078534684ef3b3498b863f",
+  "customerName": "Nguyễn Bùi Minh Hiếu",
+  "customerEmail": "buihieu11012004@gamil.com",
+  "customerPhone": "0567197354",
+  "address": "Long Khánh, Đồng Nai",
+  "note": "qqqqqqqq",
+  "items": [
+    {
+      "productId": "69062b1f783a083274ab0d23",
+      "name": "Thảm Tập Yoga TPE 2 Lớp 6mm",
+      "price": 450000,
+      "qty": 3,
+      "image": "https://meta.vn/Data/image/2020/12/09/tham-tap-yoga-tpe-sunny-2-lop-6mm-dinh-tuyen-2.jpg",
+      "selectedColor": "Cam",
+      "selectedSize": "173x61x6mm"
+    },
+    {
+      "productId": "69062b1f783a083274ab0d24",
+      "name": "Bình Lắc Shaker Thể Thao 700ml",
+      "price": 180000,
+      "qty": 3,
+      "image": "https://bizweb.dktcdn.net/thumb/large/100/392/302/products/binh-lac-1-ngan.png?v=1711022562363",
+      "selectedColor": "Dạ quang",
+      "selectedSize": "700ml"
+    }
+  ],
+  "total": 1890000,
+  "status": "Đang giao",
+  "paymentMethod": "COD",
+  "createdAt": {
+    "$date": "2025-11-12T14:02:55.076Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-12T14:03:29.606Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "691e9cc1bb3483ef21fcbf12"
+  },
+  "userId": "690785b9684ef3b3498b8641",
+  "customerName": "Nguyễn Bùi Minh Hiếu",
+  "customerEmail": "buihieu11012004@gamil.com",
+  "customerPhone": "0567197354",
+  "address": "Long Khánh, Đồng Nai",
+  "note": "aaaaaaaa",
+  "items": [
+    {
+      "productId": "69062b1f783a083274ab0d23",
+      "name": "Thảm Tập Yoga TPE 2 Lớp 6mm",
+      "price": 450000,
+      "qty": 1,
+      "image": "https://meta.vn/Data/image/2020/12/09/tham-tap-yoga-tpe-sunny-2-lop-6mm-dinh-tuyen-2.jpg",
+      "selectedColor": "Đỏ",
+      "selectedSize": "173x61x6mm"
+    },
+    {
+      "productId": "69062b1f783a083274ab0d26",
+      "name": "Vợt Tennis Wilson Pro Staff",
+      "price": 3100000,
+      "qty": 2,
+      "image": "https://cdn.shopvnb.com/uploads/gallery/vot-tennis-wilson-pro-staff-team-v14-frm-2-280gr-chinh-hang-wr136011u2_1694641903.webp",
+      "selectedColor": "Đen/Đỏ",
+      "selectedSize": "27 inch"
+    },
+    {
+      "productId": "69061c86783a083274ab0d15",
+      "name": "Áo Ba Lỗ Tập Gym Tank Top",
+      "price": 300000,
+      "qty": 4,
+      "image": "https://product.hstatic.net/200000588593/product/1sp23t018-ao-tank-top-den-1_addc85b37dfe478988186431f42637d7_master.jpg",
+      "selectedColor": "Xám",
+      "selectedSize": "XL"
+    }
+  ],
+  "total": 7850000,
+  "status": "Chờ xác nhận",
+  "paymentMethod": "COD",
+  "createdAt": {
+    "$date": "2025-11-20T04:44:49.604Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-01T09:54:55.188Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "692e78906ba41dbbf24fc72a"
+  },
+  "userId": "692e77726ba41dbbf24fc728",
+  "customerName": "Nguyễn Bùi Minh Hiếu",
+  "customerEmail": "buihieu11012004@gamil.com",
+  "customerPhone": "0567197354",
+  "address": "Long Khánh, Đồng Nai",
+  "note": "giao buổi sáng",
+  "items": [
+    {
+      "productId": "691ec2b5bb3483ef21fcbf13",
+      "name": "Phao bơi trẻ em ",
+      "price": 180000,
+      "qty": 3,
+      "image": "https://img.websosanh.vn/v10/users/review/images/eglv9c9bhfaq7/dung-cu-boi-5.jpg?compress=85",
+      "selectedColor": "Mặc định",
+      "selectedSize": "One Size"
+    },
+    {
+      "productId": "69062b1f783a083274ab0d23",
+      "name": "Thảm Tập Yoga TPE 2 Lớp 6mm",
+      "price": 450000,
+      "qty": 4,
+      "image": "https://meta.vn/Data/image/2020/12/09/tham-tap-yoga-tpe-sunny-2-lop-6mm-dinh-tuyen-2.jpg",
+      "selectedColor": "Xanh lá",
+      "selectedSize": "173x61x6mm"
+    },
+    {
+      "productId": "69062849783a083274ab0d1f",
+      "name": "Bộ 5 Dây Đàn Hồi Kháng Lực",
+      "price": 250000,
+      "qty": 3,
+      "image": "https://evosport.vn/wp-content/uploads/2024/03/Day-Khang-Luc-Gia-Re-evo02dklgr020-9.jpg",
+      "selectedColor": "Multi Color",
+      "selectedSize": "One Size"
+    }
+  ],
+  "total": 3090000,
+  "status": "Đã xác nhận",
+  "paymentMethod": "Banking",
+  "createdAt": {
+    "$date": "2025-12-02T05:26:40.274Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-02T05:29:29.627Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "692e79c76ba41dbbf24fc72d"
+  },
+  "userId": "692e77726ba41dbbf24fc728",
+  "customerName": "Nguyễn Bùi Minh Hiếu",
+  "customerEmail": "buihieu11012004@gamil.com",
+  "customerPhone": "0567197354",
+  "address": "Long Khánh, Đồng Nai",
+  "items": [
+    {
+      "productId": "69062b1f783a083274ab0d26",
+      "name": "Vợt Tennis Wilson Pro Staff",
+      "price": 3100000,
+      "qty": 3,
+      "image": "https://cdn.shopvnb.com/uploads/gallery/vot-tennis-wilson-pro-staff-team-v14-frm-2-280gr-chinh-hang-wr136011u2_1694641903.webp",
+      "selectedColor": "Đen/Đỏ",
+      "selectedSize": "27 inch"
+    }
+  ],
+  "total": 9300000,
+  "status": "Đã hủy",
+  "paymentMethod": "COD",
+  "createdAt": {
+    "$date": "2025-12-02T05:31:51.004Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-02T05:32:56.407Z"
+  },
+  "cancelReason": "Tôi đổi ý, không muốn mua nữa",
+  "cancelledAt": {
+    "$date": "2025-12-02T05:32:56.407Z"
+  }
+}]
